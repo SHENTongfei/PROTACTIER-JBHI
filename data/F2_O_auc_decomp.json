@@ -1,0 +1,30 @@
+{
+ "ext1": {
+  "auc_overall": 0.7054922849043093,
+  "share_within_target_pairs": 0.5366430260047281,
+  "auc_within_target_pairs": 0.7276582521432358,
+  "auc_cross_target_pairs": 0.6798204759082056,
+  "auc_identity_check": 0.7054922849043093,
+  "auc_target_share_only": 0.7316784869976359,
+  "auc_target_share_only_within": 0.5,
+  "auc_target_share_only_cross": 1.0,
+  "within_auc_by_target": {
+   "TLR7": 0.7276582521432358
+  },
+  "def": "Mann-Whitney decomposition: overall AUC = w_in * AUC(within-target pos-neg pairs) + (1 - w_in) * AUC(cross-target pairs); target-share-only = AUC of a rule that scores each molecule by its target's functional share (ties 0.5)"
+ },
+ "ext2": {
+  "auc_overall": 0.7467731264433894,
+  "share_within_target_pairs": 0.2536945812807882,
+  "auc_within_target_pairs": 0.7865103240804048,
+  "auc_cross_target_pairs": 0.73326510216414,
+  "auc_identity_check": 0.7467731264433894,
+  "auc_target_share_only": 0.8731527093596059,
+  "auc_target_share_only_within": 0.5,
+  "auc_target_share_only_cross": 1.0,
+  "within_auc_by_target": {
+   "TNF": 0.7865103240804048
+  },
+  "def": "Mann-Whitney decomposition: overall AUC = w_in * AUC(within-target pos-neg pairs) + (1 - w_in) * AUC(cross-target pairs); target-share-only = AUC of a rule that scores each molecule by its target's functional share (ties 0.5)"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "scaffolds": [
+  {
+   "smiles": "O=C(C=Cc1cccc(-c2ccccc2)c1)c1cccc(CN2CCNCC2)c1",
+   "n": 4,
+   "example": "CC(=O)N1CCN(Cc2ccc(O)c(C(=O)/C=C/c3cccc(-c4ccccc4)c3C)c2)CC1"
+  },
+  {
+   "smiles": "c1ccc(Cn2cnc3cnccc32)cc1",
+   "n": 4,
+   "example": "CCCCCCCNc1cc2c(nc(CCCC)n2Cc2ccccc2)c(N)n1"
+  },
+  {
+   "smiles": "c1ccc2c(c1)ncc1ncsc12",
+   "n": 4,
+   "example": "CCCc1nc2c(N)nc3ccccc3c2s1"
+  },
+  {
+   "smiles": "O=C(Nc1ccccc1)Nc1cccc(CCc2ccccc2)c1",
+   "n": 3,
+   "example": "COc1ccc(CCc2cccc(NC(=O)Nc3cccc(Cl)c3)c2)cc1"
+  },
+  {
+   "smiles": "O=C(c1ccccc1)N1CCc2c(-c3ccccc3)cccc21",
+   "n": 3,
+   "example": "O=C(c1cccc(CNCCO)c1)N1CCc2c(-c3ccccc3)cccc21"
+  },
+  {
+   "smiles": "c1ccc2c(c1)ncc1cncn12",
+   "n": 3,
+   "example": "CCCCCc1ncc2c(N)nc3ccccc3n12"
+  },
+  {
+   "smiles": "c1ccc2c(c1)ncc1nc[nH]c12",
+   "n": 3,
+   "example": "CCOCc1nc2c(N)nc3ccccc3c2n1CCOCCN"
+  },
+  {
+   "smiles": "c1cn2ccnc2cn1",
+   "n": 3,
+   "example": "COCCCc1cnc2c(N)nccn12"
+  }
+ ],
+ "n_new_scaffolds": 50,
+ "n_priority_B": 79,
+ "def": "Murcko scaffolds of priority binding-only molecules (top-5% B, both sets pooled) that do not occur in any training molecule; top 8 by molecule count"
+}

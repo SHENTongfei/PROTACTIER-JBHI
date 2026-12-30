@@ -1,0 +1,14 @@
+
+=== v3_gate 12-24 14:10 ===
+MISSING baseline: deeppurpose
+MISSING baseline: transformercpi
+MISSING baseline: hyperattention
+baselines loaded: ['mlp', 'charcnn', 'lstm', 'bilstm', 'gru', 'chartransformer', 'cnnlstm', 'deepdta']
+PERF-GATE pass: False
+FAIL: ext1 AUC 0.6190043175387927 < 0.68
+FAIL: ext1: not beating mlp (ours 0.619004 vs 0.683915, zero-shot)
+FAIL: ext2 AUC 0.6300718411453945 < 0.68
+FAIL: ext2: not beating mlp (ours 0.630072 vs 0.733443, zero-shot)
+FAIL: ext2: not beating charcnn (ours 0.630072 vs 0.631035, zero-shot)
+FAIL: ext2: not beating gru (ours 0.630072 vs 0.646088, zero-shot)
+FAIL: incomplete 8+3 baseline set; missing: ['deeppurpose', 'transformercpi', 'hyperattention']

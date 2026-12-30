@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "key": "knn_in",
+   "name": "kNN in-set",
+   "e1": 0.9728517757121977,
+   "e2": 0.9713013301483779,
+   "kind": "auc"
+  },
+  {
+   "key": "knn_tgt",
+   "name": "kNN in-target",
+   "e1": 0.9617873398285411,
+   "e2": 0.9727686507393878,
+   "kind": "auc"
+  },
+  {
+   "key": "pc1",
+   "name": "PC1 d/sd",
+   "e1": 0.08440605742081086,
+   "e2": 0.2168297928965809,
+   "kind": "d"
+  },
+  {
+   "key": "pc2",
+   "name": "PC2 d/sd",
+   "e1": 0.43093136923573505,
+   "e2": 0.8552439602551155,
+   "kind": "d"
+  },
+  {
+   "key": "umap1",
+   "name": "UMAP1 d/sd",
+   "e1": 0.2839273004980594,
+   "e2": 0.399948404366007,
+   "kind": "d"
+  },
+  {
+   "key": "umap2",
+   "name": "UMAP2 d/sd",
+   "e1": 0.46589733973127034,
+   "e2": 0.37702374122574334,
+   "kind": "d"
+  }
+ ],
+ "check": {
+  "ext1": {
+   "pca_plane_re": 0.4391,
+   "umap_plane_re": 0.5456
+  },
+  "ext2": {
+   "pca_plane_re": 0.8823,
+   "umap_plane_re": 0.5496
+  }
+ },
+ "plane_ref": {
+  "ext1": {
+   "pca": 0.43912047147750854,
+   "umap": 0.5455977320671082
+  },
+  "ext2": {
+   "pca": 0.8823024034500122,
+   "umap": 0.549639880657196
+  }
+ },
+ "def_": "per-axis class-centroid distance / pooled within-class SD (PCA: cache embeddings, PCA fit on train; UMAP: emb_umap_all ext rows); quadrature reproduces F4_L_label_sep.json plane values"
+}

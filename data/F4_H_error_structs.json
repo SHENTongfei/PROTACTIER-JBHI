@@ -1,0 +1,190 @@
+{
+ "def": "error anatomy: 10 highest-scored binding-only (y=0) + 10 lowest-scored functional (y=1) of the 4231 external rows by ensemble mean rank (rank\u53e3\u5f84; supersedes X12 B-23 selection window)",
+ "ink": "#4A2C74",
+ "rows": [
+  "B top",
+  "F low"
+ ],
+ "mols": [
+  {
+   "file": "s01.png",
+   "row": "B top",
+   "set": "ext2",
+   "row_idx": 651,
+   "mean_rank": 0.9971,
+   "y": 0,
+   "smiles": "CCn1c(=O)c2cnc3c(OC)cccc3c2n(-c2ccc(OC)c(OC)c2)c1=O"
+  },
+  {
+   "file": "s02.png",
+   "row": "B top",
+   "set": "ext1",
+   "row_idx": 1738,
+   "mean_rank": 0.9955,
+   "y": 0,
+   "smiles": "CCCCCCc1cnc2c(N)nccn12"
+  },
+  {
+   "file": "s03.png",
+   "row": "B top",
+   "set": "ext2",
+   "row_idx": 1283,
+   "mean_rank": 0.9945,
+   "y": 0,
+   "smiles": "CC(=O)N1CCN(Cc2ccc(O)c(C(=O)/C=C/c3cccc(-c4ccccc4)c3)c2)CC1"
+  },
+  {
+   "file": "s04.png",
+   "row": "B top",
+   "set": "ext1",
+   "row_idx": 751,
+   "mean_rank": 0.9932,
+   "y": 0,
+   "smiles": "CCNC(=O)Nc1ccc2c(c1)c(C)nc1ccccc12"
+  },
+  {
+   "file": "s05.png",
+   "row": "B top",
+   "set": "ext1",
+   "row_idx": 1907,
+   "mean_rank": 0.9921,
+   "y": 0,
+   "smiles": "CCCCCCc1ncc2c(N)nc3ccccc3n12"
+  },
+  {
+   "file": "s06.png",
+   "row": "B top",
+   "set": "ext2",
+   "row_idx": 163,
+   "mean_rank": 0.9909,
+   "y": 0,
+   "smiles": "O=S(=O)(Nc1cc(Cl)c(O)c(Cl)c1)c1ccc2ccccc2c1"
+  },
+  {
+   "file": "s07.png",
+   "row": "B top",
+   "set": "ext1",
+   "row_idx": 1785,
+   "mean_rank": 0.9891,
+   "y": 0,
+   "smiles": "CCCCNc1nc(N)nc2ccc(/C=C/c3ccccc3)nc12"
+  },
+  {
+   "file": "s08.png",
+   "row": "B top",
+   "set": "ext1",
+   "row_idx": 286,
+   "mean_rank": 0.9887,
+   "y": 0,
+   "smiles": "COCCCc1cnc2c(N)nccn12"
+  },
+  {
+   "file": "s09.png",
+   "row": "B top",
+   "set": "ext2",
+   "row_idx": 202,
+   "mean_rank": 0.9882,
+   "y": 0,
+   "smiles": "O=C1Nc2ccc(S(=O)(=O)Nc3ccc(O)c(Cl)c3)c3cccc1c23"
+  },
+  {
+   "file": "s10.png",
+   "row": "B top",
+   "set": "ext2",
+   "row_idx": 355,
+   "mean_rank": 0.9872,
+   "y": 0,
+   "smiles": "O=c1[nH]c(=O)n(Cc2ccccc2)c2nccnc12"
+  },
+  {
+   "file": "s11.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 113,
+   "mean_rank": 0.0012,
+   "y": 1,
+   "smiles": "CO[C@@H]1[C@H](OP(=O)(S)OC[C@H]2O[C@@H](n3ccc(N)nc3=O)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3ccc4c(=O)[nH]c(N)nc43)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3cc(C)c(=O)[nH]c3=O)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3cc(C)c(=O)[nH]c3=O)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3ccc(N)nc3=O)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3cc(C)c(=O)[nH]c3=O)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3ccc(N)nc3=O)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3cc(C)c(=O)[nH]c3=O)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3cnc4c(=O)[nH]c(N)nc43)C[C@@H]2OP(=O)(S)OC[C@H]2O[C@@H](n3cc(C)c(=O)[nH]c3=O)C[C@@H]2O)[C@@H](COP(=O)(S)O[C@H]2[C@@H](OC)[C@H](n3cnc4c(=O)[nH]c(N)nc43)O[C@@H]2COP(=O)(S)O[C@H]2C[C@H](n3cc(C)c(=O)[nH]c3=O)O[C@@H]2COP(=O)(S)O[C@H]2C[C@H](n3ccc(N)nc3=O)O[C@@H]2COP(=O)(S)O[C@H]2C[C@H](n3cc(C)c(=O)[nH]c3=O)O[C@@H]2COP(=O)(S)O[C@H]2C[C@H](n3cnc4c(N)ncnc43)O[C@@H]2COP(=O)(S)O[C@H]2C[C@H](n3cc(C)c(=O)[nH]c3=O)O[C@@H]2COP(=O)(S)O[C@@H]2[C@H](O)[C@@H](n3ccc(N)nc3=O)O[C@H]2CO)O[C@H]1n1ccc(=O)[nH]c1=O"
+  },
+  {
+   "file": "s12.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 212,
+   "mean_rank": 0.0076,
+   "y": 1,
+   "smiles": "COc1c(/C=N/N=C(N)N)ccc(/C=N/NC(=N)N)c1OC.Cl.Cl"
+  },
+  {
+   "file": "s13.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 1354,
+   "mean_rank": 0.0097,
+   "y": 1,
+   "smiles": "Cc1cn([C@H]2C[C@H](OP(=O)(S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4ccc5c(N)ncnc54)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)C[C@@H]3OP(=O)(S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(=O)(S)OCC(O)COP(=O)(S)O[C@H]3C[C@H](n4cc(C)c(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4ccc(N)nc4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4cc(C)c(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4cc(C)c(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4ccc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4ccc(N)nc4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4cc(C)c(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4cc(C)c(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4ccc(N)nc4=O)O[C@@H]3COP(=O)(S)O[C@H]3C[C@H](n4cc(C)c(=O)[nH]c4=O)O[C@@H]3CO)[C@@H](CO)O2)c(=O)[nH]c1=O"
+  },
+  {
+   "file": "s14.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 26,
+   "mean_rank": 0.0146,
+   "y": 1,
+   "smiles": "Nc1ccn([C@@H]2O[C@H](COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(N)ncnc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@H]3CO)[C@@H](OP(=O)(S)OCC(O)COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(N)nc4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(N)ncnc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3CO)[C@H]2O)c(=O)n1"
+  },
+  {
+   "file": "s15.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 1640,
+   "mean_rank": 0.0147,
+   "y": 1,
+   "smiles": "Nc1ccn([C@@H]2O[C@H](COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(N)ncnc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@H]3CO)[C@@H](OP(=O)(S)OCC(O)COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(N)nc4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(N)ncnc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(=O)(S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3CO)[C@H]2O)c(=O)n1"
+  },
+  {
+   "file": "s16.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 715,
+   "mean_rank": 0.0174,
+   "y": 1,
+   "smiles": "C=CCOc1c(/C=N/NC(=N)N)ccc(/C=N/NC(=N)N)c1OCC=C.Cl.Cl"
+  },
+  {
+   "file": "s17.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 991,
+   "mean_rank": 0.0176,
+   "y": 1,
+   "smiles": "CCCCOc1c(/C=N/N=C(N)N)ccc(/C=N/NC(=N)N)c1OCCCC.Cl.Cl"
+  },
+  {
+   "file": "s18.png",
+   "row": "F low",
+   "set": "ext2",
+   "row_idx": 2065,
+   "mean_rank": 0.0192,
+   "y": 1,
+   "smiles": "COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1.Cl"
+  },
+  {
+   "file": "s19.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 796,
+   "mean_rank": 0.0201,
+   "y": 1,
+   "smiles": "CCCCCCOc1c(/C=N/N=C(N)N)ccc(/C=N/NC(=N)N)c1OCCCCCC.Cl.Cl"
+  },
+  {
+   "file": "s20.png",
+   "row": "F low",
+   "set": "ext1",
+   "row_idx": 143,
+   "mean_rank": 0.0203,
+   "y": 1,
+   "smiles": "Nc1ccn([C@@H]2O[C@H](COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3CO)[C@@H](OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(=O)[nH]c4=O)[C@H](O)[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)[C@H](O)[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)[C@H](O)[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(=O)[nH]c4=O)[C@H](O)[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(=O)[nH]c4=O)[C@H](O)[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)[C@H](O)[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(=O)[nH]c4=O)[C@H](O)[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)[C@H](O)[C@@H]3OP(O)(=S)OCC(O)COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(N)nc4=O)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(N)nc4=O)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4cnc5c(=O)[nH]c(N)nc54)O[C@@H]3COP(O)(=S)O[C@H]3[C@@H](O)[C@H](n4ccc(=O)[nH]c4=O)O[C@@H]3CO)[C@H]2O)c(=O)n1"
+  }
+ ]
+}

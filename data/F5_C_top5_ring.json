@@ -1,0 +1,145 @@
+{
+ "k5": {
+  "ext1": 105,
+  "ext2": 106
+ },
+ "truth": {
+  "top1pct_func": {
+   "ext1": 16,
+   "ext2": 15
+  },
+  "top5pct_func": {
+   "ext1": 69,
+   "ext2": 63
+  }
+ },
+ "rows": [
+  {
+   "tid": "CHEMBL5936",
+   "name": "TLR7",
+   "set": "ext1",
+   "n": 62,
+   "nF": 26,
+   "nB": 36,
+   "scaf": 32
+  },
+  {
+   "tid": "CHEMBL5805",
+   "name": "TLR8",
+   "set": "ext1",
+   "n": 30,
+   "nF": 30,
+   "nB": 0,
+   "scaf": 15
+  },
+  {
+   "tid": "CHEMBL5255",
+   "name": "TLR4",
+   "set": "ext1",
+   "n": 6,
+   "nF": 6,
+   "nB": 0,
+   "scaf": 5
+  },
+  {
+   "tid": "CHEMBL5804",
+   "name": "TLR9",
+   "set": "ext1",
+   "n": 7,
+   "nF": 7,
+   "nB": 0,
+   "scaf": 6
+  },
+  {
+   "tid": "CHEMBL1825",
+   "name": "TNF",
+   "set": "ext1",
+   "n": 0,
+   "nF": 0,
+   "nB": 0,
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL3580522",
+   "name": "PD-L1",
+   "set": "ext1",
+   "n": 0,
+   "nF": 0,
+   "nB": 0,
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL4523993",
+   "name": "PD-1",
+   "set": "ext1",
+   "n": 0,
+   "nF": 0,
+   "nB": 0,
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5936",
+   "name": "TLR7",
+   "set": "ext2",
+   "n": 0,
+   "nF": 0,
+   "nB": 0,
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5805",
+   "name": "TLR8",
+   "set": "ext2",
+   "n": 0,
+   "nF": 0,
+   "nB": 0,
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5255",
+   "name": "TLR4",
+   "set": "ext2",
+   "n": 0,
+   "nF": 0,
+   "nB": 0,
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5804",
+   "name": "TLR9",
+   "set": "ext2",
+   "n": 0,
+   "nF": 0,
+   "nB": 0,
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL1825",
+   "name": "TNF",
+   "set": "ext2",
+   "n": 74,
+   "nF": 63,
+   "nB": 11,
+   "scaf": 32
+  },
+  {
+   "tid": "CHEMBL3580522",
+   "name": "PD-L1",
+   "set": "ext2",
+   "n": 17,
+   "nF": 0,
+   "nB": 17,
+   "scaf": 13
+  },
+  {
+   "tid": "CHEMBL4523993",
+   "name": "PD-1",
+   "set": "ext2",
+   "n": 15,
+   "nF": 0,
+   "nB": 15,
+   "scaf": 10
+  }
+ ],
+ "def": "molecules of each external target inside the set's top-5% by ensemble rank (nF = functional / nB = binding-only); scaf = distinct Murcko scaffolds among them"
+}

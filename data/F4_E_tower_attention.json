@@ -1,0 +1,42 @@
+{
+ "towers": [
+  "esm2_8m",
+  "esm2_35m",
+  "esm2_150m",
+  "esm2_650m",
+  "protbert",
+  "esmc_600m",
+  "prot_t5_xl",
+  "protgpt2",
+  "esm3_sm",
+  "esm2_3b"
+ ],
+ "att": {
+  "ext1": [
+   3.4113849523009776e-09,
+   6.581157285800998e-10,
+   1.2222228784608546e-10,
+   1.0752737589214689e-10,
+   6.22535356598064e-11,
+   1.889009226818672e-10,
+   1.0,
+   7.066094671187573e-12,
+   9.39293261226215e-12,
+   1.437407415316727e-10
+  ],
+  "ext2": [
+   2.921966141267163e-11,
+   4.478173474403713e-12,
+   7.068215370636954e-13,
+   1.143338136840033e-12,
+   3.401472083598006e-13,
+   1.362130677348694e-12,
+   1.0,
+   5.351832665185727e-14,
+   1.0063356533718607e-13,
+   1.341051618711231e-12
+  ]
+ },
+ "hero": "prot_t5_xl",
+ "def_": "mean tower attention of the delivered encoder (E1 / E2); values = X13 npy raw, tower names re-mapped to selection_v3.json order (audit B-13: the X13 JSON names were shifted by the hard-coded name table)"
+}

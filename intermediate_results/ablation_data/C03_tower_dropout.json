@@ -1,0 +1,72 @@
+{
+ "axis": "tower_dropout",
+ "variants": [
+  {
+   "name": "td0.7 (base)",
+   "ext1_mean": 0.6764,
+   "ext2_mean": 0.6801,
+   "n_seeds": 3
+  },
+  {
+   "name": "wide+lr3e-3",
+   "ext1_mean": 0.678,
+   "ext2_mean": 0.7303,
+   "n_seeds": 3
+  },
+  {
+   "name": "wide+dim256",
+   "ext1_mean": 0.6705,
+   "ext2_mean": 0.6461,
+   "n_seeds": 3
+  },
+  {
+   "name": "wide+dim256+lr3e-3",
+   "ext1_mean": 0.6794,
+   "ext2_mean": 0.6902,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+lr2e-3+td0.7",
+   "ext1_mean": 0.6708,
+   "ext2_mean": 0.6641,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+lr3e-3+td0.6",
+   "ext1_mean": 0.6802,
+   "ext2_mean": 0.6508,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+noaux+lr3e-3+td0.7",
+   "ext1_mean": 0.6655,
+   "ext2_mean": 0.6959,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+pat6+lr3e-3+td0.7",
+   "ext1_mean": 0.684,
+   "ext2_mean": 0.6558,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.75",
+   "ext1_mean": 0.6561,
+   "ext2_mean": 0.6847,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.9",
+   "ext1_mean": 0.6741,
+   "ext2_mean": 0.6595,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+drop0.2",
+   "ext1_mean": 0.6481,
+   "ext2_mean": 0.5885,
+   "n_seeds": 3
+  }
+ ],
+ "source": "diag_wide_ext/grid/grid2/grid3 (3-seed external k=0)"
+}

@@ -1,0 +1,98 @@
+GUARD 12-22 14:59:00 up pid 29720 in_job=False cfg=protect_v3.json
+GUARD 12-22 14:59:00 master pid 21600
+GUARD 12-22 20:55:40 master pid 33700
+GUARD 12-22 20:55:55 master exited rc=0; relaunch in 45s
+GUARD 12-22 22:22:43 master pid 56076
+GUARD 12-22 22:22:58 master exited rc=0; relaunch in 45s
+GUARD 12-23 00:09:38 master pid 53468
+GUARD 12-23 00:09:53 master exited rc=0; relaunch in 45s
+GUARD 12-23 04:57:23 master pid 37712
+GUARD 12-23 04:57:38 master exited rc=0; relaunch in 45s
+GUARD 12-23 08:55:09 master pid 16740
+GUARD 12-23 08:55:24 master exited rc=0; relaunch in 45s
+GUARD 12-23 09:18:54 master pid 62512
+GUARD 12-23 09:19:09 master exited rc=0; relaunch in 45s
+GUARD 12-23 09:24:57 master pid 17040
+GUARD 12-23 09:25:12 master exited rc=0; relaunch in 45s
+GUARD 12-23 09:36:19 master pid 38016
+GUARD 12-23 09:36:34 master exited rc=0; relaunch in 45s
+GUARD 12-23 09:37:35 master pid 3084
+GUARD 12-23 09:37:50 master exited rc=0; relaunch in 45s
+GUARD 12-23 09:41:06 master pid 10252
+GUARD 12-23 09:41:21 master exited rc=0; relaunch in 45s
+GUARD 12-23 11:18:35 master pid 48112
+GUARD 12-23 11:18:50 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:19:17 master pid 52936
+GUARD 12-23 13:19:32 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:24:05 master pid 11712
+GUARD 12-23 13:24:20 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:25:05 master pid 61636
+GUARD 12-23 13:25:20 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:26:21 master pid 57108
+GUARD 12-23 13:26:36 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:28:06 master pid 29604
+GUARD 12-23 13:28:21 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:33:56 master pid 36416
+GUARD 12-23 13:34:11 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:36:14 master pid 38596
+GUARD 12-23 13:36:29 master exited rc=0; relaunch in 45s
+GUARD 12-23 13:37:14 master pid 1716
+GUARD 12-23 13:37:29 master exited rc=0; relaunch in 45s
+GUARD 12-23 21:07:11 up pid 37856 in_job=False cfg=protect_v3.json
+GUARD 12-23 21:07:12 master pid 37828
+GUARD 12-23 21:21:17 master exited rc=15; relaunch in 45s
+GUARD 12-23 21:30:21 master pid 19328
+GUARD 12-23 21:30:36 master exited rc=0; relaunch in 45s
+GUARD 12-23 21:32:52 master pid 35280
+GUARD 12-23 21:33:07 master exited rc=0; relaunch in 45s
+GUARD 12-23 21:38:04 master pid 33224
+GUARD 12-23 21:38:19 master exited rc=0; relaunch in 45s
+GUARD 12-23 21:42:12 master pid 33912
+GUARD 12-23 21:42:27 master exited rc=0; relaunch in 45s
+GUARD 12-23 21:52:30 master pid 11136
+GUARD 12-23 21:52:45 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:22:24 master pid 31620
+GUARD 12-23 22:22:39 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:27:58 master pid 32180
+GUARD 12-23 22:28:13 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:29:51 master pid 7680
+GUARD 12-23 22:30:06 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:32:28 master pid 33100
+GUARD 12-23 22:32:43 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:34:56 master pid 27276
+GUARD 12-23 22:35:11 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:38:09 master pid 13928
+GUARD 12-23 22:38:24 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:39:43 master pid 3216
+GUARD 12-23 22:39:58 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:42:26 master pid 37056
+GUARD 12-23 22:42:41 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:51:04 master pid 36388
+GUARD 12-23 22:51:20 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:55:43 master pid 31712
+GUARD 12-23 22:55:59 master exited rc=0; relaunch in 45s
+GUARD 12-23 22:58:26 master pid 25448
+GUARD 12-23 22:58:41 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:05:02 master pid 23092
+GUARD 12-23 23:05:17 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:09:46 master pid 39544
+GUARD 12-23 23:10:01 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:24:30 master pid 23896
+GUARD 12-23 23:24:30 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:25:32 master pid 32240
+GUARD 12-23 23:25:32 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:26:33 master pid 35920
+GUARD 12-23 23:26:33 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:34:10 master pid 3752
+GUARD 12-23 23:34:25 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:37:22 master pid 6288
+GUARD 12-23 23:37:37 master exited rc=0; relaunch in 45s
+GUARD 12-23 23:52:34 up pid 13088 in_job=False cfg=protect_v3.json
+GUARD 12-23 23:52:34 master pid 33144
+GUARD 12-24 00:00:27 master exited rc=15; relaunch in 45s
+GUARD 12-24 00:05:56 master pid 26332
+GUARD 12-24 00:38:02 master exited rc=None; relaunch in 45s
+GUARD 12-24 08:05:30 master pid 50944
+GUARD 12-24 08:05:45 master exited rc=0; relaunch in 45s
+GUARD 12-24 12:03:07 master pid 48760
+GUARD 12-24 12:03:22 master exited rc=0; relaunch in 45s

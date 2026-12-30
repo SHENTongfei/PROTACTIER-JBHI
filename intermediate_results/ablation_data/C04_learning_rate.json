@@ -1,0 +1,72 @@
+{
+ "axis": "learning rate (wide path)",
+ "variants": [
+  {
+   "name": "lr8e-4 (base)",
+   "ext1_mean": 0.6661,
+   "ext2_mean": 0.701,
+   "n_seeds": 20
+  },
+  {
+   "name": "lr3e-3",
+   "ext1_mean": 0.6504,
+   "ext2_mean": 0.6959,
+   "n_seeds": 20
+  },
+  {
+   "name": "lr4e-3+td0.7",
+   "ext1_mean": 0.6561,
+   "ext2_mean": 0.6744,
+   "n_seeds": 20
+  },
+  {
+   "name": "w+td0.7+lr1e-3",
+   "ext1_mean": 0.6562,
+   "ext2_mean": 0.6809,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+lr2e-3",
+   "ext1_mean": 0.6581,
+   "ext2_mean": 0.673,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+lr4e-3",
+   "ext1_mean": 0.6963,
+   "ext2_mean": 0.7109,
+   "n_seeds": 3
+  },
+  {
+   "name": "wide+lr3e-3",
+   "ext1_mean": 0.678,
+   "ext2_mean": 0.7303,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+lr2e-3+td0.7",
+   "ext1_mean": 0.6708,
+   "ext2_mean": 0.6641,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+lr3e-3+td0.6",
+   "ext1_mean": 0.6802,
+   "ext2_mean": 0.6508,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+noaux+lr3e-3+td0.7",
+   "ext1_mean": 0.6655,
+   "ext2_mean": 0.6959,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+pat6+lr3e-3+td0.7",
+   "ext1_mean": 0.684,
+   "ext2_mean": 0.6558,
+   "n_seeds": 3
+  }
+ ],
+ "source": "external_main_v3_wide_lr3/_td07lr4 20-seed + diag grids (3-seed)"
+}

@@ -1,0 +1,24 @@
+{
+ "axis": "molecule encoder / pretraining",
+ "variants": [
+  {
+   "name": "gated-BlockEncoder + wd1e-3 (delivery v3.1)",
+   "ext1_mean": 0.619,
+   "ext2_mean": 0.6301,
+   "n_seeds": 20
+  },
+  {
+   "name": "wide molecule path + wd1e-3 (v3.2)",
+   "ext1_mean": 0.6744,
+   "ext2_mean": 0.71,
+   "n_seeds": 5
+  },
+  {
+   "name": "wide + ChemBERTa block, seed ensemble (v3.3)",
+   "ext1_mean": 0.7027,
+   "ext2_mean": 0.7434,
+   "n_seeds": 5
+  }
+ ],
+ "source": "external_main_v3_prev_gated / _prev_wide / (current) \u2014 all 20-seed or 5-ensemble-run deliveries"
+}

@@ -1,0 +1,192 @@
+{
+ "per_target_labels": {
+  "train": {
+   "AR": {
+    "tid": "CHEMBL1871",
+    "n": 800,
+    "func": 130
+   },
+   "EGFR": {
+    "tid": "CHEMBL203",
+    "n": 800,
+    "func": 36
+   },
+   "ESR1": {
+    "tid": "CHEMBL206",
+    "n": 800,
+    "func": 62
+   },
+   "FAK": {
+    "tid": "CHEMBL2695",
+    "n": 800,
+    "func": 134
+   },
+   "BTK": {
+    "tid": "CHEMBL5251",
+    "n": 800,
+    "func": 40
+   },
+   "CCR5": {
+    "tid": "CHEMBL274",
+    "n": 1415,
+    "func": 429
+   },
+   "CCR2": {
+    "tid": "CHEMBL4015",
+    "n": 1334,
+    "func": 622
+   }
+  },
+  "ext1": {
+   "TLR7": {
+    "tid": "CHEMBL5936",
+    "n": 1914,
+    "func": 227
+   },
+   "TLR8": {
+    "tid": "CHEMBL5805",
+    "n": 112,
+    "func": 112
+   },
+   "TLR4": {
+    "tid": "CHEMBL5255",
+    "n": 47,
+    "func": 47
+   },
+   "TLR9": {
+    "tid": "CHEMBL5804",
+    "n": 37,
+    "func": 37
+   }
+  },
+  "ext2": {
+   "TNF": {
+    "tid": "CHEMBL1825",
+    "n": 909,
+    "func": 497
+   },
+   "PD-L1": {
+    "tid": "CHEMBL3580522",
+    "n": 431,
+    "func": 0
+   },
+   "PD-1": {
+    "tid": "CHEMBL4523993",
+    "n": 781,
+    "func": 0
+   }
+  }
+ },
+ "scaffold_counts": {
+  "train": {
+   "n_mols_with_scaffold": 6701,
+   "top20": [
+    [
+     "c1ccccc1",
+     89
+    ],
+    [
+     "O=C(CNC(=O)c1ccccc1)NC1CCN(Cc2ccccc2)C1",
+     52
+    ],
+    [
+     "O=C(CNC(=O)c1ccccc1)NCCNCc1ccccc1",
+     46
+    ],
+    [
+     "c1ccc(Nc2ncnc3ccccc23)cc1",
+     41
+    ],
+    [
+     "c1ccc(Cc2cc(C3CCN(CC4CNCC4c4ccccc4)CC3)[nH]n2)cc1",
+     35
+    ],
+    [
+     "O=C1NC2(CCN(Cc3ccc(Oc4ccccc4)cc3)CC2)C(=O)NC1CC1CCCCC1",
+     30
+    ],
+    [
+     "O=C(Cc1ccccc1)NC1CCN(CCC(c2ccccc2)c2ccccc2)CC1",
+     27
+    ],
+    [
+     "c1ccc(COc2ccccc2)cc1",
+     24
+    ],
+    [
+     "c1ccc(-c2ccn(-c3ccc4ccccc4c3)n2)cc1",
+     23
+    ],
+    [
+     "O=C(C=Cc1ccccc1)c1ccccc1",
+     22
+    ],
+    [
+     "c1ccc(Nc2ccnc(Nc3ccccc3)n2)cc1",
+     22
+    ],
+    [
+     "O=C(C=Cc1ccccc1)N1CCC(CNC2CCC(c3c[nH]c4ccccc34)CC2)CC1",
+     20
+    ],
+    [
+     "O=C(C=Cc1ccccc1)NCCCCCN1CCC(c2c[nH]c3ccccc23)CC1",
+     20
+    ],
+    [
+     "c1ccc(Nc2nccc(NCc3cccnc3)n2)cc1",
+     20
+    ],
+    [
+     "O=C(C=Cc1ccccc1)N1CCC(CN2CCC(c3c[nH]c4ccccc34)CC2)CC1",
+     19
+    ],
+    [
+     "c1ccc(Cc2ccccc2)cc1",
+     19
+    ],
+    [
+     "O=C(CNC(=O)c1ccccc1)NC1CCCCC1CS(=O)(=O)c1ccccc1",
+     18
+    ],
+    [
+     "O=C(NCc1ccccc1)C1CCC(N2CCC3(C=Cc4ccccc43)CC2)C1",
+     18
+    ],
+    [
+     "O=C1CNC(=O)C2(CCN(Cc3ccc(Oc4ccccc4)cc3)CC2)N1",
+     18
+    ],
+    [
+     "c1ccc(-c2ccccc2)cc1",
+     18
+    ]
+   ]
+  },
+  "ext1": {
+   "n_mols_with_scaffold": 2110
+  },
+  "ext2": {
+   "n_mols_with_scaffold": 2116
+  }
+ },
+ "n_scaffolds": {
+  "train": 3784,
+  "ext1": 756,
+  "ext2": 891
+ },
+ "scaffold_singletons": {
+  "train": {
+   "n": 2858,
+   "share": 0.7552854122621564
+  },
+  "ext1": {
+   "n": 530,
+   "share": 0.701058201058201
+  },
+  "ext2": {
+   "n": 611,
+   "share": 0.6857463524130191
+  }
+ }
+}

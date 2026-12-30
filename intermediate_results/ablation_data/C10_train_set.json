@@ -1,0 +1,30 @@
+{
+ "axis": "training-set composition",
+ "variants": [
+  {
+   "name": "v3 (6749 rows)",
+   "ext1_mean": 0.6661,
+   "ext2_mean": 0.701,
+   "n_seeds": 20
+  },
+  {
+   "name": "v4b (7600, immune neighbours)",
+   "ext1_mean": 0.6709,
+   "ext2_mean": 0.6194,
+   "n_seeds": 20
+  },
+  {
+   "name": "v4c/v4 (with JAK classes)",
+   "ext1_mean": 0.6827,
+   "ext2_mean": 0.6176,
+   "n_seeds": 20
+  },
+  {
+   "name": "v4 (10000, all neighbours)",
+   "ext1_mean": 0.6827,
+   "ext2_mean": 0.6176,
+   "n_seeds": 20
+  }
+ ],
+ "source": "external_main_v3_wide_td07 / v4b / v4c-ish / v4 wide_td07 (20-seed)"
+}

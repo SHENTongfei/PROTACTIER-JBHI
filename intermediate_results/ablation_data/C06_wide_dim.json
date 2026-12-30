@@ -1,0 +1,30 @@
+{
+ "axis": "wide first-layer width",
+ "variants": [
+  {
+   "name": "dim512 (base)",
+   "ext1_mean": 0.6661,
+   "ext2_mean": 0.701,
+   "n_seeds": 20
+  },
+  {
+   "name": "wide+dim256",
+   "ext1_mean": 0.6705,
+   "ext2_mean": 0.6461,
+   "n_seeds": 3
+  },
+  {
+   "name": "wide+dim256+lr3e-3",
+   "ext1_mean": 0.6794,
+   "ext2_mean": 0.6902,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+dim1024",
+   "ext1_mean": 0.6895,
+   "ext2_mean": 0.6969,
+   "n_seeds": 3
+  }
+ ],
+ "source": "diag_wide_grid/_grid3 (3-seed) + 20-seed base"
+}

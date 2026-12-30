@@ -1,0 +1,104 @@
+{
+ "ext1": [
+  {
+   "tid": "CHEMBL5936",
+   "name": "TLR7",
+   "set": "ext1",
+   "n": 1914,
+   "n_func": 227,
+   "func_share": 0.11859979101358412,
+   "med_pct": 0.4797630331753555,
+   "med_pct_lo": 0.45749200236966836,
+   "med_pct_hi": 0.49929265402843603,
+   "auc_in": 0.7276582521432358,
+   "auc_in_lo": 0.6916825516590916,
+   "auc_in_hi": 0.7629058601004716
+  },
+  {
+   "tid": "CHEMBL5805",
+   "name": "TLR8",
+   "set": "ext1",
+   "n": 112,
+   "n_func": 112,
+   "func_share": 1.0,
+   "med_pct": 0.8580094786729856,
+   "med_pct_lo": 0.8114928909952608,
+   "med_pct_hi": 0.8913821090047392,
+   "auc_in": null,
+   "auc_in_lo": null,
+   "auc_in_hi": null
+  },
+  {
+   "tid": "CHEMBL5255",
+   "name": "TLR4",
+   "set": "ext1",
+   "n": 47,
+   "n_func": 47,
+   "func_share": 1.0,
+   "med_pct": 0.4666113744075829,
+   "med_pct_lo": 0.04835663507109006,
+   "med_pct_hi": 0.6114928909952607,
+   "auc_in": null,
+   "auc_in_lo": null,
+   "auc_in_hi": null
+  },
+  {
+   "tid": "CHEMBL5804",
+   "name": "TLR9",
+   "set": "ext1",
+   "n": 37,
+   "n_func": 37,
+   "func_share": 1.0,
+   "med_pct": 0.6391706161137439,
+   "med_pct_lo": 0.43654028436018943,
+   "med_pct_hi": 0.8181990521327013,
+   "auc_in": null,
+   "auc_in_lo": null,
+   "auc_in_hi": null
+  }
+ ],
+ "ext2": [
+  {
+   "tid": "CHEMBL1825",
+   "name": "TNF",
+   "set": "ext2",
+   "n": 909,
+   "n_func": 497,
+   "func_share": 0.5467546754675467,
+   "med_pct": 0.5714285714285715,
+   "med_pct_lo": 0.5327675624705328,
+   "med_pct_hi": 0.6004761904761905,
+   "auc_in": 0.7865103240804048,
+   "auc_in_lo": 0.7543614655914516,
+   "auc_in_hi": 0.8173627286083585
+  },
+  {
+   "tid": "CHEMBL3580522",
+   "name": "PD-L1",
+   "set": "ext2",
+   "n": 431,
+   "n_func": 0,
+   "func_share": 0.0,
+   "med_pct": 0.5441537010843941,
+   "med_pct_lo": 0.508863743517209,
+   "med_pct_hi": 0.5654172560113154,
+   "auc_in": null,
+   "auc_in_lo": null,
+   "auc_in_hi": null
+  },
+  {
+   "tid": "CHEMBL4523993",
+   "name": "PD-1",
+   "set": "ext2",
+   "n": 781,
+   "n_func": 0,
+   "func_share": 0.0,
+   "med_pct": 0.3787600188590287,
+   "med_pct_lo": 0.3536303630363036,
+   "med_pct_hi": 0.4113389910419614,
+   "auc_in": null,
+   "auc_in_lo": null,
+   "auc_in_hi": null
+  }
+ ]
+}

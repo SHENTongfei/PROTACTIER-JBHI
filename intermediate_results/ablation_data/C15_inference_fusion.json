@@ -1,0 +1,62 @@
+{
+ "axis": "inference-time strategy",
+ "variants": [
+  {
+   "name": "ext1 tau=1.0",
+   "auc": 0.6634
+  },
+  {
+   "name": "ext1 tau=0.7",
+   "auc": 0.6633
+  },
+  {
+   "name": "ext1 tau=0.5",
+   "auc": 0.6633
+  },
+  {
+   "name": "ext1 tau=0.3",
+   "auc": 0.6633
+  },
+  {
+   "name": "ext1 tau=0.0",
+   "auc": 0.6626
+  },
+  {
+   "name": "ext2 tau=1.0",
+   "auc": 0.6403
+  },
+  {
+   "name": "ext2 tau=0.7",
+   "auc": 0.6403
+  },
+  {
+   "name": "ext2 tau=0.5",
+   "auc": 0.6403
+  },
+  {
+   "name": "ext2 tau=0.3",
+   "auc": 0.6403
+  },
+  {
+   "name": "ext2 tau=0.0",
+   "auc": 0.6431
+  },
+  {
+   "name": "ext1 OOF-stacker",
+   "auc": 0.6973
+  },
+  {
+   "name": "ext1 rank-fusion(mlp)",
+   "auc": 0.6758
+  },
+  {
+   "name": "ext2 OOF-stacker",
+   "auc": 0.6105
+  },
+  {
+   "name": "ext2 rank-fusion(mlp)",
+   "auc": 0.7029
+  }
+ ],
+ "source": "diag_tau_inference_v3 / diag_oof_stack_v3 / diag_rank_fusion_v3"
+}

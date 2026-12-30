@@ -1,0 +1,49 @@
+{
+ "props": [
+  "MW",
+  "logP",
+  "TPSA",
+  "HBD",
+  "HBA",
+  "RotB",
+  "HAC",
+  "Arom",
+  "fCSP3",
+  "QED",
+  "SA"
+ ],
+ "rho": {
+  "ext1": [
+   -0.4202,
+   0.099,
+   -0.2777,
+   -0.0756,
+   -0.3913,
+   -0.2889,
+   -0.3927,
+   0.0749,
+   -0.2599,
+   0.2807,
+   -0.3351
+  ],
+  "ext2": [
+   -0.6463,
+   -0.113,
+   -0.4804,
+   -0.3925,
+   -0.5779,
+   -0.4189,
+   -0.6448,
+   -0.2401,
+   -0.2708,
+   0.569,
+   -0.6394
+  ]
+ },
+ "n": {
+  "ext1": 2110,
+  "ext2": 2121
+ },
+ "max_x11_diff": 0.0008000000000000229,
+ "def_": "Spearman rho of mean raw ensemble score (20 seeds, mols_*.npz S) vs RDKit property; 5 overlapping properties cross-checked against explain_data/X11 (audit tolerance)"
+}

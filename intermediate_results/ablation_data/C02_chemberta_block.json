@@ -1,0 +1,18 @@
+{
+ "axis": "ChemBERTa embedding block",
+ "variants": [
+  {
+   "name": "without ChemBERTa (single-seed mean of 20)",
+   "ext1_mean": 0.6611,
+   "ext2_mean": 0.6956,
+   "n_seeds": 20
+  },
+  {
+   "name": "with ChemBERTa 768d block (single-seed mean of 20)",
+   "ext1_mean": 0.6936,
+   "ext2_mean": 0.7319,
+   "n_seeds": 20
+  }
+ ],
+ "source": "diag_seed_ens_wd_v3.json vs diag_chemberta_ens_v3.json (single-seed means)"
+}

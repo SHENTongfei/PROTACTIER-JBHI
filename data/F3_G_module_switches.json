@@ -1,0 +1,44 @@
+{
+ "rows": [
+  {
+   "switch": "FULL",
+   "cv_mean": 0.9561340187754841
+  },
+  {
+   "switch": "w/o use_b1_e3_prior",
+   "cv_mean": 0.9572176701910056,
+   "delta": -0.0010836514155214694
+  },
+  {
+   "switch": "w/o use_b2_aux_degradation",
+   "cv_mean": 0.956654878309724,
+   "delta": -0.0005208595342398592
+  },
+  {
+   "switch": "w/o use_f3_cross",
+   "cv_mean": 0.9566450336317334,
+   "delta": -0.00051101485624927
+  },
+  {
+   "switch": "w/o use_m4_antisym",
+   "cv_mean": 0.9565083790817561,
+   "delta": -0.00037436030627202577
+  },
+  {
+   "switch": "w/o cross_attn",
+   "cv_mean": 0.9572393343977975,
+   "delta": -0.0011053156223134186
+  },
+  {
+   "switch": "w/o use_sam",
+   "cv_mean": 0.9537389358992628,
+   "delta": 0.002395082876221255
+  },
+  {
+   "switch": "w/o use_ema",
+   "cv_mean": 0.9571844007129896,
+   "delta": -0.0010503819375055068
+  }
+ ],
+ "def": "train-layer CV AUC delta when removing one architecture module, one seed (2026-12-22 ablation run); all |delta| <= 0.0024 = empty switches"
+}

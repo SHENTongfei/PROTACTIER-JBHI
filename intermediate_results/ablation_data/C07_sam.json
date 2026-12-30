@@ -1,0 +1,24 @@
+{
+ "axis": "SAM",
+ "variants": [
+  {
+   "name": "SAM on (base)",
+   "ext1_mean": 0.682,
+   "ext2_mean": 0.6963,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+wd1e-3+noaux",
+   "ext1_mean": 0.6676,
+   "ext2_mean": 0.6994,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+wd1e-3+nosam",
+   "ext1_mean": 0.6533,
+   "ext2_mean": 0.7173,
+   "n_seeds": 3
+  }
+ ],
+ "source": "diag_wide_grid6_v3.json (3-seed)"
+}

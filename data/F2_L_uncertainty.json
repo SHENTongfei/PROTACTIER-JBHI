@@ -1,0 +1,253 @@
+{
+ "sets": {
+  "ext1": {
+   "run_mean": 0.7027233706230793,
+   "boot_ci": [
+    0.662940992628899,
+    0.7409319368239512
+   ],
+   "boot_each": [
+    [
+     0.6709581434046461,
+     0.7493952225438847
+    ],
+    [
+     0.6321139284322066,
+     0.7147895266703275
+    ],
+    [
+     0.6671595627410614,
+     0.7468405600076764
+    ],
+    [
+     0.6617153493074728,
+     0.7404090781731434
+    ],
+    [
+     0.6750433437003533,
+     0.7542916623481885
+    ]
+   ],
+   "seed_auc": [
+    0.7054866795309984,
+    0.7266063248229753,
+    0.7248168093934846,
+    0.7056282152070975,
+    0.7017661129959178,
+    0.668830340764657,
+    0.65622525753187,
+    0.6840531333336136,
+    0.6803185533652559,
+    0.7213260631641492,
+    0.6619945880120683,
+    0.6905988080173654,
+    0.697493417189718,
+    0.6795281957284253,
+    0.6968193710490876,
+    0.7218025198955719,
+    0.6816007825101142,
+    0.6679460931248695,
+    0.718387446205933,
+    0.6811075096587589
+   ],
+   "seed_q": [
+    0.65622525753187,
+    0.6801209639560483,
+    0.6937090895332265,
+    0.7088180229568064,
+    0.7266063248229753
+   ],
+   "rerun": {
+    "single_model_means": [
+     0.6958,
+     0.68808,
+     0.6925049999999999,
+     0.687435,
+     0.6936100000000001
+    ],
+    "full20": [
+     0.7045,
+     0.7055
+    ],
+    "n_runs": 5,
+    "n_runs_full20": 2,
+    "spread_single": 0.008364999999999956,
+    "spread_full20": 0.0010000000000000009,
+    "min_single": 0.687435,
+    "max_single": 0.6958
+   }
+  },
+  "ext2": {
+   "run_mean": 0.7433954713502692,
+   "boot_ci": [
+    0.7190835414720429,
+    0.7669295254907894
+   ],
+   "boot_each": [
+    [
+     0.7014075554160895,
+     0.7526364379720548
+    ],
+    [
+     0.7323899922473928,
+     0.7796262038550956
+    ],
+    [
+     0.6987916514705836,
+     0.7495867272006516
+    ],
+    [
+     0.7259290698783686,
+     0.7728701420176582
+    ],
+    [
+     0.7347176259008796,
+     0.7805213779121911
+    ]
+   ],
+   "seed_auc": [
+    0.7464962186914591,
+    0.7233090662199799,
+    0.7067825673251331,
+    0.7351646826773448,
+    0.7221295754824514,
+    0.7718069500748332,
+    0.7734337056823701,
+    0.7565367574907573,
+    0.6623806880693025,
+    0.7049984636885351,
+    0.6593154989047586,
+    0.7559655965348743,
+    0.7634823720649018,
+    0.7693290283573362,
+    0.6592473560575274,
+    0.7404005312664163,
+    0.736277269528501,
+    0.7730905135244968,
+    0.7301778652208819,
+    0.7470859640602234
+   ],
+   "seed_q": [
+    0.6592473560575274,
+    0.7182928234431218,
+    0.7383389003974586,
+    0.7582731611342934,
+    0.7734337056823701
+   ],
+   "rerun": {
+    "single_model_means": [
+     0.7215,
+     0.716895,
+     0.71669,
+     0.719845,
+     0.73187
+    ],
+    "full20": [
+     0.7317,
+     0.7468
+    ],
+    "n_runs": 5,
+    "n_runs_full20": 2,
+    "spread_single": 0.015179999999999971,
+    "spread_full20": 0.015100000000000002,
+    "min_single": 0.71669,
+    "max_single": 0.73187
+   }
+  }
+ },
+ "reruns": [
+  {
+   "log": "2026-12-25_1238_chemberta_formal_run1.log",
+   "n_seeds_logged": 3,
+   "complete": false,
+   "crashed": true,
+   "delivered": false,
+   "single_model_mean": null,
+   "single_source": null,
+   "full20": {}
+  },
+  {
+   "log": "2026-12-25_1243_chemberta_formal_run2.log",
+   "n_seeds_logged": 3,
+   "complete": true,
+   "crashed": false,
+   "delivered": false,
+   "single_model_mean": {
+    "ext1": 0.6958,
+    "ext2": 0.7215
+   },
+   "single_source": "printed summary",
+   "full20": {}
+  },
+  {
+   "log": "2026-12-25_1252_chemberta_formal_run3.log",
+   "n_seeds_logged": 20,
+   "complete": true,
+   "crashed": false,
+   "delivered": false,
+   "single_model_mean": {
+    "ext1": 0.68808,
+    "ext2": 0.716895
+   },
+   "single_source": "20 seed lines",
+   "full20": {}
+  },
+  {
+   "log": "2026-12-25_1318_chemberta_ens_run4.log",
+   "n_seeds_logged": 20,
+   "complete": true,
+   "crashed": true,
+   "delivered": false,
+   "single_model_mean": {
+    "ext1": 0.6925049999999999,
+    "ext2": 0.71669
+   },
+   "single_source": "20 seed lines",
+   "full20": {
+    "ext1": 0.7045,
+    "ext2": 0.7317
+   }
+  },
+  {
+   "log": "2026-12-25_1328_chemberta_ens_run5.log",
+   "n_seeds_logged": 20,
+   "complete": true,
+   "crashed": true,
+   "delivered": false,
+   "single_model_mean": {
+    "ext1": 0.687435,
+    "ext2": 0.719845
+   },
+   "single_source": "20 seed lines",
+   "full20": {}
+  },
+  {
+   "log": "2026-12-25_1337_chemberta_ens_DELIVERED.log",
+   "n_seeds_logged": 20,
+   "complete": true,
+   "crashed": false,
+   "delivered": true,
+   "single_model_mean": {
+    "ext1": 0.6936100000000001,
+    "ext2": 0.73187
+   },
+   "single_source": "20 seed lines",
+   "full20": {
+    "ext1": 0.7055,
+    "ext2": 0.7468
+   }
+  },
+  {
+   "log": "2026-12-25_1515_chemberta_train_run_unknown.log",
+   "n_seeds_logged": 0,
+   "complete": false,
+   "crashed": false,
+   "delivered": false,
+   "single_model_mean": null,
+   "single_source": null,
+   "full20": {}
+  }
+ ],
+ "n_boot": 1000,
+ "def": "three uncertainty sources: (1) molecule-level bootstrap CI of the mean AUC of the 5 ensemble runs; (2) spread of the 20 single-seed models; (3) run-to-run spread of the whole 20-seed training with the same configuration (5 complete runs on 2026-12-25 incl. the delivered one; a 6th run crashed before printing any mean and is excluded)"
+}

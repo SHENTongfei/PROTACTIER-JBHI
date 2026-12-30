@@ -1,0 +1,57 @@
+{
+ "def": "dist_over_sd = Mahalanobis-like distance between class centroids in the 2-D plane (per-axis standardised by the pooled within-class SD); axis_auc = best univariate AUC over the two axes; knn_cv_auc = 5-fold CV AUC of a 15-NN classifier on the 768-D ChemBERTa embedding (in-set, supervised: how far the evidence class is a function of chemical series / target identity)",
+ "evr_train_pca": [
+  0.1416580080986023,
+  0.12788093090057373
+ ],
+ "sets": {
+  "ext1": {
+   "n": 2110,
+   "n_func": 423,
+   "pca12": {
+    "dist_over_sd": 0.43912047147750854,
+    "axis_auc": [
+     0.6501735563711374,
+     0.3498264436288626
+    ],
+    "axis_auc_best": 0.6501735563711374
+   },
+   "umap12": {
+    "dist_over_sd": 0.5455977320671082,
+    "axis_auc": [
+     0.6604685251281879,
+     0.3395314748718121
+    ],
+    "axis_auc_best": 0.6604685251281879
+   },
+   "knn_cv_auc_768": 0.9728517757121977,
+   "knn_within_target": {
+    "CHEMBL5936": 0.9617873398285411
+   }
+  },
+  "ext2": {
+   "n": 2121,
+   "n_func": 497,
+   "pca12": {
+    "dist_over_sd": 0.8823024034500122,
+    "axis_auc": [
+     0.736897988918734,
+     0.2631020110812659
+    ],
+    "axis_auc_best": 0.736897988918734
+   },
+   "umap12": {
+    "dist_over_sd": 0.549639880657196,
+    "axis_auc": [
+     0.5761713135958609,
+     0.4238286864041391
+    ],
+    "axis_auc_best": 0.5761713135958609
+   },
+   "knn_cv_auc_768": 0.9713013301483779,
+   "knn_within_target": {
+    "CHEMBL1825": 0.9727686507393878
+   }
+  }
+ }
+}

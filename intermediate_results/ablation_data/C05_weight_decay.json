@@ -1,0 +1,36 @@
+{
+ "axis": "weight decay",
+ "variants": [
+  {
+   "name": "wd1e-4 (base)",
+   "ext1_mean": 0.6661,
+   "ext2_mean": 0.701,
+   "n_seeds": 20
+  },
+  {
+   "name": "w+td0.7+ema",
+   "ext1_mean": 0.6666,
+   "ext2_mean": 0.6051,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+rdrop",
+   "ext1_mean": 0.6691,
+   "ext2_mean": 0.6789,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+wd1e-3",
+   "ext1_mean": 0.682,
+   "ext2_mean": 0.6963,
+   "n_seeds": 3
+  },
+  {
+   "name": "w+td0.7+wd1e-2",
+   "ext1_mean": 0.6748,
+   "ext2_mean": 0.6645,
+   "n_seeds": 3
+  }
+ ],
+ "source": "diag_wide_grid5_v3.json (3-seed)"
+}

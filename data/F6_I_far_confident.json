@@ -1,0 +1,17 @@
+{
+ "ext1": {
+  "n_top5": 105,
+  "n_far": 67,
+  "n_far_F": 33,
+  "rate": 0.4925373134328358,
+  "share_of_top5": 0.638095238095238
+ },
+ "ext2": {
+  "n_top5": 106,
+  "n_far": 15,
+  "n_far_F": 5,
+  "rate": 0.3333333333333333,
+  "share_of_top5": 0.14150943396226415
+ },
+ "def": "within the set's top-5%: molecules whose nearest unique training neighbour (Morgan r2) is farther than Tanimoto 0.3 — count and their functional share"
+}

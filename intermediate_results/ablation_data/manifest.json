@@ -1,0 +1,77 @@
+{
+ "C01_molecule_encoder": {
+  "axis": "molecule encoder / pretraining",
+  "variants": 3,
+  "source": "external_main_v3_prev_gated / _prev_wide / (current) \u2014 all 20-seed or 5-ensemble-run deliveries"
+ },
+ "C02_chemberta_block": {
+  "axis": "ChemBERTa embedding block",
+  "variants": 2,
+  "source": "diag_seed_ens_wd_v3.json vs diag_chemberta_ens_v3.json (single-seed means)"
+ },
+ "C03_tower_dropout": {
+  "axis": "tower_dropout",
+  "variants": 11,
+  "source": "diag_wide_ext/grid/grid2/grid3 (3-seed external k=0)"
+ },
+ "C04_learning_rate": {
+  "axis": "learning rate (wide path)",
+  "variants": 11,
+  "source": "external_main_v3_wide_lr3/_td07lr4 20-seed + diag grids (3-seed)"
+ },
+ "C05_weight_decay": {
+  "axis": "weight decay",
+  "variants": 5,
+  "source": "diag_wide_grid5_v3.json (3-seed)"
+ },
+ "C06_wide_dim": {
+  "axis": "wide first-layer width",
+  "variants": 4,
+  "source": "diag_wide_grid/_grid3 (3-seed) + 20-seed base"
+ },
+ "C07_sam": {
+  "axis": "SAM",
+  "variants": 3,
+  "source": "diag_wide_grid6_v3.json (3-seed)"
+ },
+ "C08_aux_head": {
+  "axis": "prot8k auxiliary head",
+  "variants": 3,
+  "source": "diag_wide_grid2/grid6 (3-seed)"
+ },
+ "C09_training_switches": {
+  "axis": "EMA / RDrop / patience",
+  "variants": 4,
+  "source": "diag_wide_grid5/grid2 (3-seed)"
+ },
+ "C10_train_set": {
+  "axis": "training-set composition",
+  "variants": 4,
+  "source": "external_main_v3_wide_td07 / v4b / v4c-ish / v4 wide_td07 (20-seed)"
+ },
+ "C11_class_reweighting": {
+  "axis": "v3-row duplication weighting",
+  "variants": 2,
+  "source": "diag_wide_reweight_v3.json (3-seed) vs wide_td07 20-seed"
+ },
+ "C12_two_stage": {
+  "axis": "two-stage curriculum",
+  "variants": 1,
+  "source": "diag_two_stage_v3.json (3-seed)"
+ },
+ "C13_feature_expansion": {
+  "axis": "feature blocks",
+  "variants": 2,
+  "source": "diag_wide_ext_v3.json (base) + diag_feat5_v3.json"
+ },
+ "C14_ensemble_size": {
+  "axis": "seed-ensemble size",
+  "variants": 2,
+  "source": "diag_chemberta_ens_v3.json (20 seeds, 5 draws per k)"
+ },
+ "C15_inference_fusion": {
+  "axis": "inference-time strategy",
+  "variants": 14,
+  "source": "diag_tau_inference_v3 / diag_oof_stack_v3 / diag_rank_fusion_v3"
+ }
+}

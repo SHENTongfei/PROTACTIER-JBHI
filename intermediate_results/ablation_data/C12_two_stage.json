@@ -1,0 +1,12 @@
+{
+ "axis": "two-stage curriculum",
+ "variants": [
+  {
+   "name": "two-stage curriculum (v3 full -> new-class ft)",
+   "ext1_mean": 0.6298,
+   "ext2_mean": 0.6001,
+   "n_seeds": 3
+  }
+ ],
+ "source": "diag_two_stage_v3.json (3-seed)"
+}

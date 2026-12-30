@@ -1,0 +1,227 @@
+{
+ "score_file": "results/diag_chemberta_ens_v3_scores.npz",
+ "label_def": "y = 1 functional (majority of the pair's ChEMBL rows are functional assays) / 0 binding-only",
+ "score_def": "raw model score per seed (20 x n); higher = more functional-like",
+ "mean_rank_def": "mean over 20 seeds of per-seed rank-normalised score in (0,1] (higher = model ranks it higher)",
+ "runs": {
+  "ext1": {
+   "grouping": "RandomState(0).permutation(20), consecutive 4s [build_ens_gate.py]",
+   "combination": "mean of per-seed ranks (script rank function)",
+   "groups": [
+    [
+     18,
+     1,
+     19,
+     8
+    ],
+    [
+     10,
+     17,
+     6,
+     13
+    ],
+    [
+     4,
+     2,
+     5,
+     14
+    ],
+    [
+     9,
+     7,
+     16,
+     11
+    ],
+    [
+     3,
+     0,
+     15,
+     12
+    ]
+   ],
+   "recorded_runs": [
+    0.7106702485002123,
+    0.6757655888935133,
+    0.7091210634514244,
+    0.701932172180252,
+    0.7161277800899942
+   ],
+   "reproduced_runs": [
+    0.7106702485002123,
+    0.6757655888935133,
+    0.7091210634514246,
+    0.701932172180252,
+    0.7161277800899942
+   ],
+   "stable_rank_runs": [
+    0.7106709491718761,
+    0.6757690922518326,
+    0.7091203627797606,
+    0.7019258661352773,
+    0.7161158686717087
+   ],
+   "note": "recorded runs reproduced to 1e-9 with the generating script's rank function; the data layer uses stable ranks (ties broken by row order), whose run AUCs differ only through tied scores"
+  },
+  "ext2": {
+   "grouping": "RandomState(0).permutation(20), consecutive 4s [build_ens_gate.py]",
+   "combination": "mean of per-seed ranks (script rank function)",
+   "groups": [
+    [
+     18,
+     1,
+     19,
+     8
+    ],
+    [
+     10,
+     17,
+     6,
+     13
+    ],
+    [
+     4,
+     2,
+     5,
+     14
+    ],
+    [
+     9,
+     7,
+     16,
+     11
+    ],
+    [
+     3,
+     0,
+     15,
+     12
+    ]
+   ],
+   "recorded_runs": [
+    0.7271876331882923,
+    0.756868799000902,
+    0.7248936971583194,
+    0.7500161064911638,
+    0.7580111209126682
+   ],
+   "reproduced_runs": [
+    0.7271876331882923,
+    0.756868799000902,
+    0.7248936971583194,
+    0.7500161064911637,
+    0.7580111209126681
+   ],
+   "stable_rank_runs": [
+    0.7271832968252867,
+    0.7568675600400432,
+    0.7248912192366018,
+    0.7500161064911637,
+    0.7580197936386793
+   ],
+   "note": "recorded runs reproduced to 1e-9 with the generating script's rank function; the data layer uses stable ranks (ties broken by row order), whose run AUCs differ only through tied scores"
+  }
+ },
+ "sets": {
+  "ext1": {
+   "n": 2110,
+   "n_func": 423,
+   "n_bind": 1687,
+   "parsed": 2110,
+   "auc_20seed_meanrank": 0.705492,
+   "auc_single_seed_mean": 0.693617,
+   "auc_single_seed_min_max": [
+    0.656225,
+    0.726606
+   ],
+   "auc_5runs": [
+    0.71067,
+    0.675766,
+    0.709121,
+    0.701932,
+    0.716128
+   ],
+   "auc_5runs_mean": 0.702723,
+   "top1pct": {
+    "k": 21,
+    "func": 16,
+    "rate": 0.7619
+   },
+   "top5pct": {
+    "k": 105,
+    "func": 69,
+    "rate": 0.6571
+   },
+   "pchembl_pairs_with_value": {
+    "func": 180,
+    "bind": 962
+   }
+  },
+  "ext2": {
+   "n": 2121,
+   "n_func": 497,
+   "n_bind": 1624,
+   "parsed": 2121,
+   "auc_20seed_meanrank": 0.746773,
+   "auc_single_seed_mean": 0.731871,
+   "auc_single_seed_min_max": [
+    0.659247,
+    0.773434
+   ],
+   "auc_5runs": [
+    0.727188,
+    0.756869,
+    0.724894,
+    0.750016,
+    0.758011
+   ],
+   "auc_5runs_mean": 0.743395,
+   "top1pct": {
+    "k": 21,
+    "func": 15,
+    "rate": 0.7143
+   },
+   "top5pct": {
+    "k": 106,
+    "func": 63,
+    "rate": 0.5943
+   },
+   "pchembl_pairs_with_value": {
+    "func": 259,
+    "bind": 1113
+   }
+  }
+ },
+ "cols": {
+  "smi/can/scaffold": "SMILES as given / canonical RDKit / Murcko scaffold",
+  "target": "ChEMBL target id of the pair",
+  "tgt": "0..6 index into targets.ORDER",
+  "y": "1 functional / 0 binding-only (assay-type evidence)",
+  "desc13": "raw RDKit descriptors (see F1_M_desc_corr.json)",
+  "MW": "RDKit property",
+  "logP": "RDKit property",
+  "TPSA": "RDKit property",
+  "HBD": "RDKit property",
+  "HBA": "RDKit property",
+  "RotB": "RDKit property",
+  "HAC": "RDKit property",
+  "Arom": "RDKit property",
+  "fCSP3": "RDKit property",
+  "QED": "RDKit property",
+  "SA": "RDKit property",
+  "S": "raw model score, 20 seeds x n",
+  "R": "per-seed rank-normalised score (0,1]",
+  "mean_rank": "mean of R over seeds",
+  "rank": "1 = model's top molecule (descending mean_rank)",
+  "seed_std": "SD of R over seeds",
+  "seed_auc": "AUC of each single seed (20,)",
+  "run_scores": "rank-score of each of the 5 four-member ensembles (5, n)",
+  "run_auc": "AUC of each of the 5 runs (5,)",
+  "nn_func_tani": "max Tanimoto to any unique training functional molecule",
+  "nn_func_row": "row of that neighbour in train_v3_mixed",
+  "nn_any_tani": "max Tanimoto to any unique training molecule",
+  "nn_any_row": "its row",
+  "nn_any_target": "its training target",
+  "nn_any_y": "its evidence class",
+  "pchembl": "max pChEMBL of the pair (NaN if none)"
+ }
+}

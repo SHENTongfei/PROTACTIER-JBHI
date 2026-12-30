@@ -1,0 +1,106 @@
+{
+ "tids_ext": [
+  "CHEMBL5936",
+  "CHEMBL5805",
+  "CHEMBL5255",
+  "CHEMBL5804",
+  "CHEMBL1825",
+  "CHEMBL3580522",
+  "CHEMBL4523993"
+ ],
+ "names_ext": [
+  "TLR7",
+  "TLR8",
+  "TLR4",
+  "TLR9",
+  "TNF",
+  "PD-L1",
+  "PD-1"
+ ],
+ "tids_train": [
+  "CHEMBL1871",
+  "CHEMBL203",
+  "CHEMBL206",
+  "CHEMBL2695",
+  "CHEMBL5251",
+  "CHEMBL274",
+  "CHEMBL4015"
+ ],
+ "names_train": [
+  "AR",
+  "EGFR",
+  "ESR1",
+  "FAK",
+  "BTK",
+  "CCR5",
+  "CCR2"
+ ],
+ "counts": [
+  [
+   2,
+   1,
+   12,
+   8,
+   3,
+   8,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   2,
+   1,
+   5,
+   2
+  ],
+  [
+   4,
+   3,
+   0,
+   3,
+   2,
+   2,
+   3
+  ],
+  [
+   4,
+   0,
+   0,
+   2,
+   1,
+   2,
+   6
+  ]
+ ],
+ "total": 79,
+ "skipped": 0,
+ "def": "for each priority binding-only molecule (top-5% B): its nearest unique training functional molecule's target; cell = molecule count ext-target → train-target"
+}

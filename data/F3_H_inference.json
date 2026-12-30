@@ -1,0 +1,130 @@
+{
+ "tau": {
+  "tau_list": [
+   1.0,
+   0.7,
+   0.5,
+   0.3,
+   0.0
+  ],
+  "seed": 0,
+  "sets": {
+   "ext1_TLR_innate": [
+    {
+     "tau": 1.0,
+     "auc": 0.6633594964132618
+    },
+    {
+     "tau": 0.7,
+     "auc": 0.6633440816366569
+    },
+    {
+     "tau": 0.5,
+     "auc": 0.6633244628300687
+    },
+    {
+     "tau": 0.3,
+     "auc": 0.6633020413368255
+    },
+    {
+     "tau": 0.0,
+     "auc": 0.6625957642996576
+    }
+   ],
+   "ext2_cytokine_checkpoint": [
+    {
+     "tau": 1.0,
+     "auc": 0.640286918555669
+    },
+    {
+     "tau": 0.7,
+     "auc": 0.640294971801251
+    },
+    {
+     "tau": 0.5,
+     "auc": 0.6403048834881209
+    },
+    {
+     "tau": 0.3,
+     "auc": 0.6403358575095895
+    },
+    {
+     "tau": 0.0,
+     "auc": 0.6430950233420225
+    }
+   ]
+  }
+ },
+ "oof": {
+  "sets": {
+   "ext1_TLR_innate": {
+    "ours_auc": 0.651606429923725,
+    "mlp_auc": 0.702397418165053,
+    "stack_auc": 0.6972607941973177
+   },
+   "ext2_cytokine_checkpoint": {
+    "ours_auc": 0.5883961403891329,
+    "mlp_auc": 0.8080279707803472,
+    "stack_auc": 0.6105276982089581
+   }
+  }
+ },
+ "fusion": {
+  "sets": {
+   "ext1_TLR_innate": {
+    "ours_auc": 0.6633594964132618,
+    "mlp_auc": 0.6821466057362587,
+    "fusion": [
+     {
+      "w_mlp": 0.0,
+      "auc": 0.6633594964132618
+     },
+     {
+      "w_mlp": 0.25,
+      "auc": 0.6721171915398101
+     },
+     {
+      "w_mlp": 0.5,
+      "auc": 0.6788177146612743
+     },
+     {
+      "w_mlp": 0.75,
+      "auc": 0.6824605066416667
+     },
+     {
+      "w_mlp": 1.0,
+      "auc": 0.6821459050645948
+     }
+    ]
+   },
+   "ext2_cytokine_checkpoint": {
+    "ours_auc": 0.640286918555669,
+    "mlp_auc": 0.7443726397795641,
+    "fusion": [
+     {
+      "w_mlp": 0.0,
+      "auc": 0.6402875380360984
+     },
+     {
+      "w_mlp": 0.25,
+      "auc": 0.67789681438384
+     },
+     {
+      "w_mlp": 0.5,
+      "auc": 0.7136563221694701
+     },
+     {
+      "w_mlp": 0.75,
+      "auc": 0.7383859809100911
+     },
+     {
+      "w_mlp": 1.0,
+      "auc": 0.7443726397795641
+     }
+    ]
+   }
+  },
+  "note": "rank fusion ours(ckpt seed0)+mlp(5seeds)"
+ },
+ "def": "inference-time strategies measured on the previous-generation seed-0 checkpoint (honest: at that point the MLP baseline scored higher on both sets, and OOF stacking did not overturn the ranking)"
+}

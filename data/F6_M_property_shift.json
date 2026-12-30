@@ -1,0 +1,68 @@
+{
+ "rows": [
+  {
+   "prop": "MW",
+   "mean_T1": 339.5066,
+   "mean_B": 570.633,
+   "z_T1": -0.2848,
+   "z_B": 0.0,
+   "n_T1": 8,
+   "n_B": 3311
+  },
+  {
+   "prop": "logP",
+   "mean_T1": 3.3723,
+   "mean_B": 3.3263,
+   "z_T1": 0.015,
+   "z_B": 0.0,
+   "n_T1": 8,
+   "n_B": 3311
+  },
+  {
+   "prop": "TPSA",
+   "mean_T1": 71.0375,
+   "mean_B": 143.6586,
+   "z_T1": -0.2212,
+   "z_B": 0.0,
+   "n_T1": 8,
+   "n_B": 3311
+  },
+  {
+   "prop": "HBD",
+   "mean_T1": 1.75,
+   "mean_B": 3.4192,
+   "z_T1": -0.1916,
+   "z_B": 0.0,
+   "n_T1": 8,
+   "n_B": 3311
+  },
+  {
+   "prop": "HBA",
+   "mean_T1": 4.0,
+   "mean_B": 8.4781,
+   "z_T1": -0.2349,
+   "z_B": 0.0,
+   "n_T1": 8,
+   "n_B": 3311
+  },
+  {
+   "prop": "QED",
+   "mean_T1": 0.6773,
+   "mean_B": 0.45,
+   "z_T1": 0.9706,
+   "z_B": 0.0,
+   "n_T1": 8,
+   "n_B": 3311
+  },
+  {
+   "prop": "SA",
+   "mean_T1": 1.9967,
+   "mean_B": 3.0929,
+   "z_T1": -0.8834,
+   "z_B": 0.0,
+   "n_T1": 8,
+   "n_B": 3311
+  }
+ ],
+ "def": "standardized mean difference (T1 − all binding-only) / pooled SD per property; binding-only reference sits at 0"
+}

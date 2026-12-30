@@ -1,0 +1,182 @@
+{
+ "rows": [
+  {
+   "tid": "CHEMBL5936",
+   "name": "TLR7",
+   "set": "ext1",
+   "n": 36,
+   "tiers": [
+    2,
+    11,
+    23
+   ],
+   "scaf": 21
+  },
+  {
+   "tid": "CHEMBL5805",
+   "name": "TLR8",
+   "set": "ext1",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5255",
+   "name": "TLR4",
+   "set": "ext1",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5804",
+   "name": "TLR9",
+   "set": "ext1",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL1825",
+   "name": "TNF",
+   "set": "ext1",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL3580522",
+   "name": "PD-L1",
+   "set": "ext1",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL4523993",
+   "name": "PD-1",
+   "set": "ext1",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5936",
+   "name": "TLR7",
+   "set": "ext2",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5805",
+   "name": "TLR8",
+   "set": "ext2",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5255",
+   "name": "TLR4",
+   "set": "ext2",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL5804",
+   "name": "TLR9",
+   "set": "ext2",
+   "n": 0,
+   "tiers": [
+    0,
+    0,
+    0
+   ],
+   "scaf": 0
+  },
+  {
+   "tid": "CHEMBL1825",
+   "name": "TNF",
+   "set": "ext2",
+   "n": 11,
+   "tiers": [
+    2,
+    6,
+    3
+   ],
+   "scaf": 10
+  },
+  {
+   "tid": "CHEMBL3580522",
+   "name": "PD-L1",
+   "set": "ext2",
+   "n": 17,
+   "tiers": [
+    4,
+    9,
+    4
+   ],
+   "scaf": 13
+  },
+  {
+   "tid": "CHEMBL4523993",
+   "name": "PD-1",
+   "set": "ext2",
+   "n": 15,
+   "tiers": [
+    0,
+    4,
+    11
+   ],
+   "scaf": 10
+  }
+ ],
+ "tier_totals": [
+  2,
+  6,
+  11,
+  19,
+  23,
+  18
+ ],
+ "def": "priority binding-only molecules (top-5% B) per external target, stacked by tier; scaf = distinct Murcko scaffolds among them",
+ "tier_def": "T1 = outer-transfer twin ≥0.3 & QED ≥0.5 & seed stable; T2 = exactly 2 of 3; T3 = ≤1; stable = seed_std ≤ set top-5% B median (0.031/0.026)"
+}

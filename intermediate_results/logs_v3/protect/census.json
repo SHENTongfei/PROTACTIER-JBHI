@@ -1,0 +1,127 @@
+{
+ "t": 1798206812.8562152,
+ "procs": {
+  "p_guard.py": [
+   [
+    13088,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_guard.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_nteb_console.py": [
+   [
+    12192,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_nteb_console.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_checkpoint.py": [
+   [
+    32488,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_checkpoint.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_watchdog.py": [
+   [
+    15640,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_watchdog.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "server.py": [
+   [
+    25852,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ],
+   [
+    30312,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ],
+   [
+    50432,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ],
+   [
+    14200,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ],
+   [
+    4960,
+    "C:\\Program1\\versions\\5.13.2\\resources\\vendor\\python\\python.exe C:/Users/TS/.workbuddy/cn-paper-mcp/server.py"
+   ],
+   [
+    3296,
+    "C:\\ProgramData\\anaconda3\\python.exe C:/Users/TS/.workbuddy/keyan-mcp/server.py"
+   ],
+   [
+    45320,
+    "C:\\Users\\TS\\.workbuddy\\outlook-mail-mcp\\venv\\Scripts\\python.exe -X utf8 C:/Users/TS/.workbuddy/outlook-mail-mcp/server.py"
+   ],
+   [
+    51776,
+    "C:\\Users\\TS\\.workbuddy\\outlook-mail-mcp\\venv\\Scripts\\python.exe -X utf8 C:/Users/TS/.workbuddy/outlook-mail-mcp/server.py"
+   ],
+   [
+    41576,
+    "C:\\Program1\\versions\\5.13.2\\resources\\vendor\\python\\python.exe C:/Users/TS/.workbuddy/wechat-push-mcp/server.py"
+   ]
+  ],
+  "p_box.py": [
+   [
+    12392,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json events"
+   ],
+   [
+    16944,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json nteb_console"
+   ],
+   [
+    13100,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json monitor"
+   ],
+   [
+    20836,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json checkpoint"
+   ],
+   [
+    37624,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json watchdog"
+   ],
+   [
+    35640,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json sentinel"
+   ]
+  ],
+  "p_master.py": [
+   [
+    37260,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_master.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_monitor.py": [
+   [
+    44800,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_monitor.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_sentinel.py": [
+   [
+    44240,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_sentinel.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "ring.py": [
+   [
+    47976,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/ring.py D:/protactier/code/protect_v3.json"
+   ]
+  ],
+  "(no script)": [
+   [
+    45932,
+    "C:\\Users\\TS\\.workbuddy\\binaries\\python\\envs\\qdhhc-keyan\\Scripts\\python.exe -m qdhhc_mcp"
+   ],
+   [
+    54552,
+    "C:\\Users\\TS\\.workbuddy\\binaries\\python\\envs\\qdhhc-keyan\\Scripts\\python.exe -m qdhhc_mcp"
+   ]
+  ]
+ }
+}

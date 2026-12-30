@@ -1,0 +1,30 @@
+{
+ "rows": [
+  {
+   "name": "wide",
+   "cv": 0.9444,
+   "zero_ext1": 0.6764494444374378,
+   "zero_ext2": 0.680111456918853
+  },
+  {
+   "name": "wide+CB",
+   "cv": 0.949153519014684,
+   "zero_ext1": 0.7073056231703712,
+   "zero_ext2": 0.7252971854113185
+  },
+  {
+   "name": "v4",
+   "cv": 0.9536273077172288,
+   "zero_ext1": 0.6189217784167903,
+   "zero_ext2": 0.53167220688664
+  },
+  {
+   "name": "v4b",
+   "cv": 0.9417478135351208,
+   "zero_ext1": 0.5920093651774591,
+   "zero_ext2": 0.5778858805542615
+  }
+ ],
+ "rho_cv_vs_zero_ext2": -0.19999999999999998,
+ "def": "does the train-layer CV AUC predict the external zero-shot AUC? one point per model-generation (mean over seeds); honest answer expected: no clean ranking"
+}

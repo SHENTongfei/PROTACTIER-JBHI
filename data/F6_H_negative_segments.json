@@ -1,0 +1,51 @@
+{
+ "range": [
+  2.2461,
+  7.0600240000000065
+ ],
+ "ext1": {
+  "segs": [
+   {
+    "seg": "below",
+    "n": 126,
+    "missed": 126,
+    "miss_rate": 1.0
+   },
+   {
+    "seg": "inside",
+    "n": 252,
+    "missed": 187,
+    "miss_rate": 0.7420634920634921
+   },
+   {
+    "seg": "above",
+    "n": 45,
+    "missed": 41,
+    "miss_rate": 0.9111111111111111
+   }
+  ]
+ },
+ "ext2": {
+  "segs": [
+   {
+    "seg": "below",
+    "n": 116,
+    "missed": 91,
+    "miss_rate": 0.7844827586206896
+   },
+   {
+    "seg": "inside",
+    "n": 373,
+    "missed": 337,
+    "miss_rate": 0.903485254691689
+   },
+   {
+    "seg": "above",
+    "n": 8,
+    "missed": 6,
+    "miss_rate": 0.75
+   }
+  ]
+ },
+ "def": "external functional molecules bucketed by logP vs the training functional class's 5–95% logP range; miss = NOT in the set's top-5% by ensemble rank"
+}

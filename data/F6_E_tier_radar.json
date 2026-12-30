@@ -1,0 +1,51 @@
+{
+ "axes": [
+  "score pct",
+  "twin Tani",
+  "QED",
+  "novelty",
+  "stability",
+  "potency rec"
+ ],
+ "groups": {
+  "T1": {
+   "pct": 0.9735362075476337,
+   "tani": 0.3378995433789954,
+   "qed": 0.6808549482883288,
+   "nov": 1.0,
+   "stab": 0.9351361595776979,
+   "pot": 0.0,
+   "n": 8
+  },
+  "T2": {
+   "pct": 0.9606789250353607,
+   "tani": 0.25464370145221205,
+   "qed": 0.6389900353208624,
+   "nov": 1.0,
+   "stab": 0.9194200310311346,
+   "pot": 0.0,
+   "n": 30
+  },
+  "T3": {
+   "pct": 0.9395568128241395,
+   "tani": 0.25806451612903225,
+   "qed": 0.6088199043422198,
+   "nov": 1.0,
+   "stab": 0.8821356625128443,
+   "pot": 0.0,
+   "n": 41
+  },
+  "allB": {
+   "pct": 0.43744075829383877,
+   "tani": 0.25,
+   "qed": 0.4500716684976149,
+   "nov": 1.0,
+   "stab": 0.6801508131566243,
+   "pot": 0.0,
+   "n": 3311
+  }
+ },
+ "uni_std": 0.28867513459481287,
+ "thr_note": "twin ≥0.3 (0.6 band empty)",
+ "def": "median per tier (pooled E1 + E2): score percentile; max Tanimoto to training functional; QED; share with a scaffold absent from training; stability = 1 − seed_std/(1/√12); share with a pChEMBL ≥ 6.5 record"
+}

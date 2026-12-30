@@ -1,0 +1,11 @@
+============================================================
+ PROTACTIER-V3  12-25 21:53:20  [v3_gate]
+------------------------------------------------------------
+ OVERALL  100.00%  [########################]
+ GPU 500s   3.0% avg   now   2%
+ RAM free  6.4G | COMMIT  63% of 57G
+ ALARM    none recently
+ TASK     (lock idle)
+ STAGES   v3_select 100% v3_final 100% v3_external 100% v3_baselines 100% v3_zs 100% v3_gate 100%
+ LOG      FAIL: incomplete 8+3 baseline set; missing: ['deeppurpose', 'transform
+============================================================

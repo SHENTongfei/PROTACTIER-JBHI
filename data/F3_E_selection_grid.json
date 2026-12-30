@@ -1,0 +1,138 @@
+{
+ "grid": [
+  {
+   "i": 0,
+   "cfg": {},
+   "loto_mean": 0.649965415361129,
+   "seeds": [
+    0.6451892044340443,
+    0.6547416262882136
+   ]
+  },
+  {
+   "i": 1,
+   "cfg": {
+    "tower_dropout": 0.5
+   },
+   "loto_mean": 0.6620559976937963,
+   "seeds": [
+    0.6551459479539484,
+    0.6689660474336442
+   ]
+  },
+  {
+   "i": 2,
+   "cfg": {
+    "rank_norm": true
+   },
+   "loto_mean": 0.6462173389258952,
+   "seeds": [
+    0.6476551203869935,
+    0.6447795574647969
+   ]
+  },
+  {
+   "i": 3,
+   "cfg": {
+    "biophys": true
+   },
+   "loto_mean": 0.6511040374592951,
+   "seeds": [
+    0.6501315616328925,
+    0.6520765132856978
+   ]
+  },
+  {
+   "i": 4,
+   "cfg": {
+    "tower_dropout": 0.5,
+    "rank_norm": true
+   },
+   "loto_mean": 0.659418336623526,
+   "seeds": [
+    0.6588962303053545,
+    0.6599404429416975
+   ]
+  },
+  {
+   "i": 5,
+   "cfg": {
+    "tower_dropout": 0.5,
+    "biophys": true
+   },
+   "loto_mean": 0.6572084178832077,
+   "seeds": [
+    0.6547514125867665,
+    0.6596654231796489
+   ]
+  },
+  {
+   "i": 6,
+   "cfg": {
+    "rank_norm": true,
+    "biophys": true
+   },
+   "loto_mean": 0.6481407560803929,
+   "seeds": [
+    0.6442388712339688,
+    0.6520426409268171
+   ]
+  },
+  {
+   "i": 7,
+   "cfg": {
+    "tower_dropout": 0.5,
+    "rank_norm": true,
+    "biophys": true
+   },
+   "loto_mean": 0.656207448392328,
+   "seeds": [
+    0.6572055267671946,
+    0.6552093700174615
+   ]
+  }
+ ],
+ "towers": [
+  "esm2_8m",
+  "esm2_35m",
+  "esm2_150m",
+  "esm2_650m",
+  "protbert",
+  "esmc_600m",
+  "prot_t5_xl",
+  "protgpt2",
+  "esm3_sm",
+  "esm2_3b"
+ ],
+ "best": {
+  "cfg": {
+   "d_model": 128,
+   "bilinear_rank": 16,
+   "cross_attn": false,
+   "use_b1_e3_prior": false,
+   "use_b2_aux_degradation": false,
+   "use_f3_cross": false,
+   "use_m4_antisym": false,
+   "use_m6_evidential": false,
+   "loss": "bce_posw",
+   "use_sam": true,
+   "sam_rho": 0.05,
+   "use_ema": false,
+   "ema_decay": 0.999,
+   "use_rdrop": false,
+   "rdrop_w": 1.0,
+   "feature_noise": 0.0,
+   "lr": 0.0008,
+   "wd": 0.0001,
+   "epochs": 40,
+   "patience": 8,
+   "tower_top": 4,
+   "seed": 0,
+   "tower_dropout": 0.5
+  },
+  "loto_mean": 0.6620559976937963,
+  "rank_norm": false,
+  "biophys": false
+ },
+ "def": "selection-stage grid on the gated encoder: 2^3 switch combinations (tower_dropout 0.5 / rank_norm / biophys prior) x 2 seeds, scored by leave-one-target-out CV AUC; the winner seeded the gated generation"
+}

@@ -1,0 +1,137 @@
+{
+ "t": 1798048030.018214,
+ "procs": {
+  "p_guard.py": [
+   [
+    13088,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_guard.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_nteb_console.py": [
+   [
+    12192,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_nteb_console.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_checkpoint.py": [
+   [
+    32488,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_checkpoint.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_watchdog.py": [
+   [
+    15640,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_watchdog.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "server.py": [
+   [
+    25852,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ],
+   [
+    30312,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ],
+   [
+    43464,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ],
+   [
+    43528,
+    "C:/Users/TS/.zcode/bin/outlook-mail-mcp/venv/Scripts/python.exe -X utf8 C:/Users/TS/.zcode/bin/outlook-mail-mcp/server.py"
+   ]
+  ],
+  "p_box.py": [
+   [
+    12392,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json events"
+   ],
+   [
+    16944,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json nteb_console"
+   ],
+   [
+    13100,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json monitor"
+   ],
+   [
+    20836,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json checkpoint"
+   ],
+   [
+    37624,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json watchdog"
+   ],
+   [
+    35640,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/p_box.py D:/protactier/code/protect_v3.json sentinel"
+   ]
+  ],
+  "p_sentinel.py": [
+   [
+    10756,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_sentinel.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "p_master.py": [
+   [
+    37260,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_master.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ],
+  "baselines.py": [
+   [
+    11948,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -X utf8 -u -I D:/protactier/code/baselines.py v3"
+   ],
+   [
+    14540,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -X utf8 -u -I D:\\protactier\\code\\baselines.py charcnn v3"
+   ]
+  ],
+  "named_software.py": [
+   [
+    37672,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -X utf8 -u -I named_software.py v3"
+   ]
+  ],
+  "named_binding.py": [
+   [
+    22536,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -X utf8 -u -I named_binding.py v3"
+   ]
+  ],
+  "run_gates.py": [
+   [
+    10548,
+    "\"C:\\ProgramData\\anaconda3\\python.exe\" C:\\Users\\TS\\Doubao\\chats\\2026-12-23\\new-chat-20\\WEFL_Qingdao_Frontiers\\work\\60_gate_project\\logs\\run_gates.py"
+   ]
+  ],
+  "gate_runner.py": [
+   [
+    2496,
+    "C:\\ProgramData\\anaconda3\\python.exe \"C:\\Users\\TS\\AppData\\Local\\Doubao\\User Data\\Default\\.doubao\\agent_mode\\workspace\\.user_skills\\paper-full-pipeline\\scripts\\gate_runner.py\" --project C:\\Users\\TS\\Doubao\\chats\\2026-12-23\\new-chat-20\\WEFL_Qingdao_Frontiers\\work\\60_gate_project --check cite-links"
+   ]
+  ],
+  "ring.py": [
+   [
+    43364,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/ring.py D:/protactier/code/protect_v3.json"
+   ]
+  ],
+  "pcore.py": [
+   [
+    19388,
+    "C:\\Users\\TS\\.conda\\envs\\protactier\\python.exe -S -X utf8 C:/Users/TS/.zcode/skills/保护体系/scripts/pcore.py D:/protactier/code/protect_v3.json restart p_monitor"
+   ]
+  ],
+  "p_monitor.py": [
+   [
+    44800,
+    "C:/Users/TS/.conda/envs/protactier/python.exe -S -X utf8 -u C:\\Users\\TS\\.zcode\\skills\\保护体系\\scripts\\p_monitor.py D:\\protactier\\code\\protect_v3.json"
+   ]
+  ]
+ }
+}

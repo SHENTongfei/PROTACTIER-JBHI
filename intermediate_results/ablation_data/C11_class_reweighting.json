@@ -1,0 +1,18 @@
+{
+ "axis": "v3-row duplication weighting",
+ "variants": [
+  {
+   "name": "v3 rows x2 + v4 new classes x1 (reweighted)",
+   "ext1_mean": 0.6845,
+   "ext2_mean": 0.5326,
+   "n_seeds": 3
+  },
+  {
+   "name": "v3 plain (no duplication, 20 seeds)",
+   "ext1_mean": 0.6661,
+   "ext2_mean": 0.701,
+   "n_seeds": 20
+  }
+ ],
+ "source": "diag_wide_reweight_v3.json (3-seed) vs wide_td07 20-seed"
+}

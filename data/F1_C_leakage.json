@@ -1,0 +1,140 @@
+{
+ "random 5-fold": {
+  "folds": [
+   {
+    "n_val": 1350,
+    "exact": 0.06,
+    "scaffold": 0.5296296296296297,
+    "twin": 0.677037037037037
+   },
+   {
+    "n_val": 1350,
+    "exact": 0.04814814814814815,
+    "scaffold": 0.5518518518518518,
+    "twin": 0.6755555555555556
+   },
+   {
+    "n_val": 1350,
+    "exact": 0.04962962962962963,
+    "scaffold": 0.5422222222222223,
+    "twin": 0.6918518518518518
+   },
+   {
+    "n_val": 1350,
+    "exact": 0.04888888888888889,
+    "scaffold": 0.54,
+    "twin": 0.702962962962963
+   },
+   {
+    "n_val": 1349,
+    "exact": 0.050407709414381024,
+    "scaffold": 0.5277983691623425,
+    "twin": 0.6856931060044478
+   }
+  ],
+  "mean": {
+   "exact": 0.051414875216209535,
+   "scaffold": 0.5383004145732093,
+   "twin": 0.686620102682371
+  }
+ },
+ "scaffold-grouped 5-fold": {
+  "folds": [
+   {
+    "n_val": 1350,
+    "exact": 0.0022222222222222222,
+    "scaffold": 0.0,
+    "twin": 0.49407407407407405
+   },
+   {
+    "n_val": 1350,
+    "exact": 0.002962962962962963,
+    "scaffold": 0.0,
+    "twin": 0.5474074074074075
+   },
+   {
+    "n_val": 1350,
+    "exact": 0.0022222222222222222,
+    "scaffold": 0.0,
+    "twin": 0.5674074074074074
+   },
+   {
+    "n_val": 1350,
+    "exact": 0.0022222222222222222,
+    "scaffold": 0.0,
+    "twin": 0.4837037037037037
+   },
+   {
+    "n_val": 1349,
+    "exact": 0.0007412898443291327,
+    "scaffold": 0.0,
+    "twin": 0.5648628613787992
+   }
+  ],
+  "mean": {
+   "exact": 0.0020741838947917527,
+   "scaffold": 0.0,
+   "twin": 0.5314910907942784
+  }
+ },
+ "leave-one-target-out": {
+  "folds": [
+   {
+    "n_val": 800,
+    "exact": 0.01375,
+    "scaffold": 0.18125,
+    "twin": 0.085
+   },
+   {
+    "n_val": 800,
+    "exact": 0.045,
+    "scaffold": 0.20375,
+    "twin": 0.17125
+   },
+   {
+    "n_val": 800,
+    "exact": 0.085,
+    "scaffold": 0.21875,
+    "twin": 0.1325
+   },
+   {
+    "n_val": 800,
+    "exact": 0.0325,
+    "scaffold": 0.12375,
+    "twin": 0.0975
+   },
+   {
+    "n_val": 800,
+    "exact": 0.03,
+    "scaffold": 0.09375,
+    "twin": 0.12
+   },
+   {
+    "n_val": 1415,
+    "exact": 0.10176678445229682,
+    "scaffold": 0.223321554770318,
+    "twin": 0.22897526501766785
+   },
+   {
+    "n_val": 1334,
+    "exact": 0.10344827586206896,
+    "scaffold": 0.2391304347826087,
+    "twin": 0.2983508245877061
+   }
+  ],
+  "mean": {
+   "exact": 0.05878072290205225,
+   "scaffold": 0.18338599850756096,
+   "twin": 0.16193944137219626
+  }
+ },
+ "duplicates": {
+  "rows": 6749,
+  "unique_molecules": 6516,
+  "duplicate_rows": 233,
+  "molecules_with_conflicting_labels": 14,
+  "rows_in_conflicting_molecules": 28
+ },
+ "twin_thr": 0.6,
+ "def": "for each split scheme: share of validation rows whose molecule has, in the training folds, an identical structure / the same Murcko scaffold / a near-twin (Morgan r2 2048-bit Tanimoto >= thr). Random split uses KFold(5, shuffle, seed 0)."
+}

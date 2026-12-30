@@ -1,0 +1,18 @@
+{
+ "axis": "feature blocks",
+ "variants": [
+  {
+   "name": "4276-dim base blocks",
+   "ext1_mean": 0.6764,
+   "ext2_mean": 0.6801,
+   "n_seeds": 3
+  },
+  {
+   "name": "9013-dim (+desc_v2 217 +morgan-count 4096 +Avalon 512)",
+   "ext1_mean": 0.6764,
+   "ext2_mean": 0.5821,
+   "n_seeds": 3
+  }
+ ],
+ "source": "diag_wide_ext_v3.json (base) + diag_feat5_v3.json"
+}
