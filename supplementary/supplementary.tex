@@ -45,6 +45,7 @@ Functional Target Mining''}
 {Supplementary Materials: PROTACTIER}
 
 \maketitle
+\vspace*{-2.5em}
 
 % ---------------------------------------------------------------------------
 \section*{Scope, Provenance, and Reading Guide}
@@ -67,25 +68,37 @@ The delivered model is the five disjoint four-member seed ensembles over
 twenty random seeds; ``full20'' is the 20-member mean-rank ensemble. Section~A
 gives the abbreviation and internal-code glossary; Section~B carries the items
 the main text promises (Tables S1--S4, Notes S1--S2); Section~C carries the
-full detail tables (S5--S14).
+full detail tables (S5--S14); Section~D records the derivations and
+provenance detail behind the one-line table notes.
 
 % ---------------------------------------------------------------------------
 \section*{A.~~Abbreviations and Internal-Code Glossary}
 \addcontentsline{toc}{section}{A. Abbreviations and Internal-Code Glossary}
 
 Table~A1 lists the standard abbreviations (base set = main-text Abbreviations
-section; additions = abbreviations used in this supplement).
+section; additions = abbreviations used in this document).
 Table~A2 decodes every internal short code and artifact name that appears in
-the manuscript, in this supplement, or in the underlying data files. These
+the manuscript, in this document, or in the underlying data files. These
 codes were introduced as compact working labels during the study; they are
 expanded here one by one so that no code reaches a reader undefined.
 
 \medskip
-\noindent\head{Table A1.} \textit{Standard abbreviations.}\par\nopagebreak\smallskip\nopagebreak\noindent\footnotesize
-\begin{tabular}{@{}l p{14.2cm}@{}}
+\begin{longtable}{@{}l L{14.6cm}@{}}
+\multicolumn{2}{@{}p{17.0cm}@{}}{\head{Table A1.} \textit{Standard
+abbreviations.} Base set = main-text Abbreviations section; additions =
+abbreviations used in this document; the table breaks across pages and repeats
+its header, marked \textit{(continued)}.}\\
 \toprule
 Abbreviation & Meaning \\
 \midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\head{Table A1 --- continued.}}\\
+\toprule
+Abbreviation & Meaning \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
 
 AUC & area under the receiver operating characteristic curve (main-text base) \\
 MLP & multilayer perceptron (main-text base) \\
@@ -123,12 +136,11 @@ TPSA & topological polar surface area \\
 Trf & character transformer encoder (roster label) \\
 t-SNE \allowbreak / UMAP & t-distributed stochastic neighbor embedding \allowbreak / uniform-manifold approximation and projection \\
 td \allowbreak / wd & tower dropout \allowbreak / weight decay (configuration codes; Table~A2) \\
-\bottomrule
-\end{tabular}
-\par\bigskip
+\end{longtable}
+\par\medskip
 
 \noindent\head{Table A2.} \textit{Internal codes and artifact-name glossary.} Every short
-code used by the working files, the manuscript, or this supplement. ``Source''
+code used by the working files, the manuscript, or this document. ``Source''
 names the defining artifact. Page-size chunks; continued chunks repeat the
 header.\par\nopagebreak\smallskip\nopagebreak\noindent\footnotesize
 \begin{tabular}{@{}L{3.0cm} L{5.6cm} L{7.6cm}@{}}
@@ -146,7 +158,7 @@ ext2 & External Set 2 & Cytokine-checkpoint library: TNF/PD-L1/PD-1, 2121 pairs 
 F1--F6 & Result-figure code names & F1 = training-set panels (Fig.~4 of the manuscript, 15 panels A--O); F2 = external zero-shot panels (Fig.~5, 15 panels); F3 = ablation panels (Fig.~6, 15 panels); F4 = interpretability panels (Fig.~7, 15 panels); F5 = mining panels (Fig.~8, 16 panels); F6 = candidate-level panels (Fig.~9, 15 panels). The \src{figures/\allowbreak data/\allowbreak F*\_\allowbreak *.\allowbreak json} files are the panel data packages. \\
 \bottomrule
 \end{tabular}
-\par\bigskip\noindent\footnotesize\head{Table A2 --- chunk 2 of 4 (continued).}\par\nopagebreak\smallskip\nopagebreak
+\par\medskip\noindent\footnotesize\head{Table A2 --- chunk 2 of 4 (continued).}\par\nopagebreak\smallskip\nopagebreak
 \begin{tabular}{@{}L{3.0cm} L{5.6cm} L{7.6cm}@{}}
 \toprule
 Code & Full name \allowbreak / referent & Definition and source \\
@@ -162,7 +174,7 @@ wide & wide generation (no ChemBERTa) & Three-seed wide-generation baseline, tow
 wide+CB & delivered generation & Wide generation plus the ChemBERTa embedding block; two CV seeds 0.9508/0.9475, delivered external ensembles (\src{F3\_\allowbreak C\_\allowbreak generations.\allowbreak json:\allowbreak generations.\allowbreak wide+CB}; \src{final\_\allowbreak main\_\allowbreak v3.\allowbreak json}). \\
 \bottomrule
 \end{tabular}
-\par\bigskip\noindent\footnotesize\head{Table A2 --- chunk 3 of 4 (continued).}\par\nopagebreak\smallskip\nopagebreak
+\par\medskip\noindent\footnotesize\head{Table A2 --- chunk 3 of 4 (continued).}\par\nopagebreak\smallskip\nopagebreak
 \begin{tabular}{@{}L{3.0cm} L{5.6cm} L{7.6cm}@{}}
 \toprule
 Code & Full name \allowbreak / referent & Definition and source \\
@@ -178,7 +190,7 @@ tier T1/T2/T3 & mining triage tiers & Disambiguation: in mining context (F6 pane
 outer-transfer band & Tanimoto $\geq 0.30$ to training functional & Pre-declared near-twin band for external stratification; the training-internal 0.6 band is empty for all 4231 external pairs (maxima 0.50/0.55) (\src{F5\_\allowbreak M\_\allowbreak two\_\allowbreak step.\allowbreak json:\allowbreak thr\_\allowbreak note}). \\
 \bottomrule
 \end{tabular}
-\par\bigskip\noindent\footnotesize\head{Table A2 --- chunk 4 of 4 (continued).}\par\nopagebreak\smallskip\nopagebreak
+\par\medskip\noindent\footnotesize\head{Table A2 --- chunk 4 of 4 (continued).}\par\nopagebreak\smallskip\nopagebreak
 \begin{tabular}{@{}L{3.0cm} L{5.6cm} L{7.6cm}@{}}
 \toprule
 Code & Full name \allowbreak / referent & Definition and source \\
@@ -188,7 +200,7 @@ X13 & tower-attention extraction & Explainability package artifact holding raw m
 M1\_* \allowbreak / M2\_* & early mining-pass data files & \src{mining\_\allowbreak fig1\_\allowbreak data/\allowbreak M1\_\allowbreak *.\allowbreak json} and \src{mining\_\allowbreak fig2\_\allowbreak data/\allowbreak M2\_\allowbreak *.\allowbreak json}: the initial mining pass; see Note~S2 before reading their mining statistics. \\
 \bottomrule
 \end{tabular}
-\par\bigskip
+\par\medskip
 
 % ---------------------------------------------------------------------------
 \section*{B.~~Items Referenced from the Main Text (Tables S1--S4, Notes S1--S2)}
@@ -209,30 +221,8 @@ wide+CB & 10 towers (\src{selection\_\allowbreak v3.\allowbreak json:\allowbreak
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Row values from
-\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak C\_\allowbreak generations.\allowbreak json} (\src{generations.\allowbreak gated}, \src{.\allowbreak wide},
-\src{.\allowbreak wide+CB}); the per-seed CV/LOTO arrays are quoted verbatim; single-seed
-zero-shot columns report the count of seeds and the derived mean of the listed
-array (gated: 20 seeds per set, \src{generations.\allowbreak gated.\allowbreak zero\_\allowbreak single};
-wide: 3 seeds per set, tower-dropout 0.5 caliber; wide+CB: 20 delivered seeds
-per set, \src{F2\_\allowbreak G\_\allowbreak methods.\allowbreak json:\allowbreak sets.\allowbreak ext*.\allowbreak ours\_\allowbreak single\_\allowbreak mean}
-$= 0.6936/0.7319$, matching the $k=1$ row of Table~S6).
-``---'' = not run (the delivered generation was never LOTO-tested; gated had no
-ensemble stage). Delivered generation (wide+CB) values 0.7027/0.7434 (5-run
-mean) and 0.7055/0.7468 (full20) are the main-text co-occurring values.
-Tower register: external and interpretability layers run the ten towers of
-\src{selection\_\allowbreak v3.\allowbreak json:\allowbreak towers} $=$ \src{F4\_\allowbreak E\_\allowbreak tower\_\allowbreak attention.\allowbreak json:\allowbreak towers};
-the internal benchmark layer runs the eight-tower subset of
-\src{selection\_\allowbreak v4.\allowbreak json:\allowbreak towers} without the two newest-generation models
-(esmc\_600m, esm3\_sm); the tower lists are the single declared difference
-between the layers. Delivered configuration:
-\src{results/\allowbreak final\_\allowbreak main\_\allowbreak v3.\allowbreak json:\allowbreak cfg} --- lr $8{\times}10^{-4}$, wd
-$10^{-3}$, tower dropout 0.7, SAM $\rho=0.05$, 40 epochs, patience 8,
-d\_model 128, all richer interaction modules off, loss bce\_posw; CV seeds
-0.9507912/0.9475159 (\src{final\_\allowbreak main\_\allowbreak v3.\allowbreak json:\allowbreak seeds[*].\allowbreak cv\_\allowbreak auc\_\allowbreak mean}).
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F3\_C\_generations.json:generations.*, results/final\_main\_v3.json:cfg/seeds.\par\medskip
 
-\clearpage
 \begin{longtable}{@{}l r L{2.6cm} c r L{11.2cm}@{}}
 \multicolumn{6}{@{}p{17.1cm}@{}}{\head{Table S2.} \textit{Molecules whose string
 representation exceeds the delivered 256-character molecular-string window (the
@@ -410,18 +400,7 @@ Ext.\,2 & 1699 & CHEMBL3580522 (PD-L1) & bind. & 265 & \texttt{\scriptsize CC[C@
 Ext.\,2 & 1775 & CHEMBL4523993 (PD-1) & bind. & 260 & \texttt{\scriptsize CCCC[C@@H]1C(O)N(C)[C@H](CC\allowbreak CC)C(O)NC(CCCNC(=N\allowbreak )N)C(=O)N[C@@H](C(O)NCC\allowbreak (N)=O)CSCN[C@H](c2cccc\allowbreak c2)C(=O)N(C)[C@H](C)C(\allowbreak O)N[C@H](CC(N)=O)C(=O)\allowbreak N2CCC[C@@H]2C(=O)NC(Cc2\allowbreak c[nH]cn2)C(=O)N[C@H](CC(C\allowbreak )C)C(=O)N[C@H](CO)C(=O\allowbreak )NCC(=O)N[C@H](CO)C(=O\allowbreak )N[C@H](Cc2c[nH]c3ccccc23\allowbreak )C(=O)N1C} \\
 \end{longtable}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Rows are the entries of
-\src{figures/\allowbreak data/\allowbreak mols\_\allowbreak train.\allowbreak npz}, \src{mols\_\allowbreak ext1.\allowbreak npz}, \src{mols\_\allowbreak ext2.\allowbreak npz}
-(fields \src{can}, \src{target}, \src{y}) whose canonical SMILES string is
-longer than 256 characters --- the cap enforced by
-\src{code/\allowbreak data\_\allowbreak core.\allowbreak py} (\src{MAX\_\allowbreak CHAR\_\allowbreak LEN = 256}), i.e.\ the
-molecular-string window the manuscript reports as the 256-token truncation.
-Recomputed counts 17/60/27 match main.tex Methods verbatim. ``Row'' is the
-0-based row index in the npz; ``Len.'' the SMILES character count (criterion
-value); target names appended from \src{data/\allowbreak chembl\_\allowbreak target\_\allowbreak map.\allowbreak json} and
-\src{F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbreak json}. The training set stores pair rows: a molecule
-appears once per target pair it participates in.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/mols\_train.npz, mols\_ext1.npz, mols\_ext2.npz (can/target/y).\par\medskip
 
 \medskip
 \noindent\head{Table S3.} \textit{Full numerical values behind the
@@ -451,26 +430,7 @@ PROTACTIER (delivered full20) & & \textbf{0.7055} & & \textbf{0.7468} \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Rule values verbatim from
-\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak I\_\allowbreak trivial.\allowbreak json} (\src{sets.\allowbreak ext1.\allowbreak <rule>.\allowbreak auc},
-\src{.\allowbreak sign}; ext2 the same). Sign convention (file \src{def}): the direction
-with AUC $\geq 0.5$ is kept; $+$ = larger value scored functional, $-$ =
-smaller value scored functional. ``Best single-property rule'' and the
-``target-share oracle'' rows repeat the file extrema (derived argmax).
-PROTACTIER row: \src{results/\allowbreak diag\_\allowbreak chemberta\_\allowbreak ens\_\allowbreak v3.\allowbreak json:\allowbreak set\_\allowbreak ext1.\allowbreak full20}
-$=0.7054937$, \src{:\allowbreak set\_\allowbreak ext2.\allowbreak full20} $=0.7467750$, quoted at the main text's
-4-decimal precision; the score-level recomputation in
-\src{F2\_\allowbreak O\_\allowbreak auc\_\allowbreak decomp.\allowbreak json} (\src{ext*.\allowbreak auc\_\allowbreak overall} $=0.7054923/0.7467731$)
-rounds to the same values. Data/finding, stated without framing: on
-External~Set~2 the HAC rule with negative direction reaches 0.8697, the QED
-rule 0.8154, and the target-share oracle 0.8732, all above the delivered
-model's 0.7468; on External~Set~1 the target-share oracle reaches 0.7317
-against 0.7055. The main-text Supplementary Material statement describes this
-rule as the ``hierarchical-clustering negative rule''; the data file defines
-it as the heavy-atom-count single-property rule with negative direction
-(\src{F2\_\allowbreak I\_\allowbreak trivial.\allowbreak json:\allowbreak sets.\allowbreak ext2.\allowbreak HAC}). The wording mismatch is flagged to
-the main text; the numbers are as above.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F2\_I\_trivial.json:sets.ext1/ext2.<rule>.auc.\par\medskip
 
 \medskip
 \begin{longtable}{@{}R{1.0cm} R{2.0cm} R{2.5cm} R{2.4cm} R{2.5cm} R{2.9cm}@{}}
@@ -513,8 +473,7 @@ $k$ & func.\ rows & func.\ molecules & distinct mol. & precision$^{\dagger}$ & e
 1000 & 295 & 195 & 899 & 0.2950 & 1.47 \\
 1055 & 302 & 200 & 952 & 0.2863 & 1.43 \\
 \midrule
-\multicolumn{6}{@{}l}{\head{Table S4b --- set-level grid, External Set 2.}}\\
-$k$ & func.\ rows & func.\ molecules & distinct mol. & precision$^{\dagger}$ & enrich.\ factor$^{\dagger}$ \\
+\multicolumn{6}{@{}l}{\head{Table S4b --- set-level grid, External Set 2.}}\\*
 \midrule
 
 1 & 1 & 1 & 1 & 1.0000 & 4.27 \\
@@ -540,16 +499,7 @@ $k$ & func.\ rows & func.\ molecules & distinct mol. & precision$^{\dagger}$ & e
 1060 & 394 & 394 & 1035 & 0.3717 & 1.59 \\
 \end{longtable}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Grids verbatim from
-\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak D\_\allowbreak topk.\allowbreak json} (\src{sets.\allowbreak ext1.\allowbreak k}, \src{hits\_\allowbreak rows},
-\src{hits\_\allowbreak distinct}, \src{n\_\allowbreak distinct}; ext2 the same). File definition: the
-top-$k$ rows of the 20-member mean-rank score; a molecule counts once and is
-functional if any of its rows is. $^{\dagger}$Derived: precision $=$
-hits/k; enrichment factor $=$ precision $/$ base rate (base rates
-\src{sets.\allowbreak ext*.\allowbreak base\_\allowbreak rate} $=$ 0.2005 \allowbreak / 0.2343). The rows $k=21$ (16/15
-hits), $k=105$ (69), $k=106$ (63) are the main-text Table~T4 co-occurring
-values (0.7619, 0.6571, 0.7143, 0.5943).
-\par\medskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F2\_D\_topk.json:sets.ext1/ext2.{k,hits\_rows,hits\_distinct,n\_distinct}.\par\medskip
 \noindent\head{Table S4c --- per-target enrichment detail (both sets).}\par\nopagebreak\smallskip\nopagebreak\noindent\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}l l r r r r r r l@{}}
 \toprule
@@ -566,15 +516,7 @@ PD-1 & ext2 & 781 & 0 & 0.0000 & 15 & 0 \allowbreak / 15 & 10 & --- (single-clas
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} $n$, $n_{\mathrm{func}}$, share, and the
-within-target AUC with molecule-level bootstrap bounds from
-\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbreak json} (\src{ext*.\allowbreak name/\allowbreak n/\allowbreak n\_\allowbreak func/\allowbreak func\_\allowbreak share/\allowbreak auc\_\allowbreak in/\allowbreak auc\_\allowbreak in\_\allowbreak lo/\allowbreak auc\_\allowbreak in\_\allowbreak hi});
-AUC is undefined on single-class targets and the file stores \src{null}
-(TLR4/TLR8/TLR9 all functional; PD-L1/PD-1 all binding-only). Top-5\% columns
-from \src{F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json} (\src{rows.\allowbreak name/\allowbreak set/\allowbreak n/\allowbreak nF/\allowbreak nB/\allowbreak scaf}): molecules
-of the target inside the set's top-5\% by ensemble rank; $n_F$ functional,
-$n_B$ binding-only, \src{scaf} = distinct Murcko scaffolds among them.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F2\_B\_circos\_target.json:ext*, figures/data/F5\_C\_top5\_ring.json:rows.\par\medskip
 
 \medskip
 \noindent\head{Note S1 --- label boundary of the mining candidates and
@@ -646,7 +588,7 @@ anchor discussed in the main text, i.e.\ confirmation proceeds in small
 focused rounds at the top of the ranking, with each round's yield updating the
 tier thresholds rather than the ranking itself.
 
-\par\bigskip
+\par\medskip
 \noindent\head{Note S2 --- early mining statistics vs.\ delivered panel
 values.}\par\nopagebreak\smallskip\nopagebreak
 \noindent\footnotesize
@@ -668,7 +610,7 @@ delivered panel values.}\par\nopagebreak\smallskip\nopagebreak
 \footnotesize\setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}l l r r r r@{}}
 \toprule
-Metric & Set & early pass$^{a}$ & delivered$^{b}$ & main text & base rate \\
+Metric & Set & early pass & delivered & main text & base rate \\
 \midrule
 
 top-1\% hits ($k{=}21$) & ext1 & 3 & 16 & 16 of 21 & 0.200 \\
@@ -678,21 +620,7 @@ top-5\% hits ($k{=}105/106$) & ext2 & 5 & 63 & 63 of 106 & 0.234 \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize $^{a}$\src{mining\_\allowbreak fig1\_\allowbreak data/\allowbreak M1\_\allowbreak 01\_\allowbreak global\_\allowbreak enrichment.\allowbreak json}
-and \src{M1\_\allowbreak 14\_\allowbreak mining\_\allowbreak statistics.\allowbreak json} (\src{per\_\allowbreak set.\allowbreak *.\allowbreak top1\%.\allowbreak hits},
-\src{top5\%.\allowbreak hits}; both files carry the same values). $^{b}$Delivered panel
-values from \src{F2\_\allowbreak D\_\allowbreak topk.\allowbreak json} (\src{sets.\allowbreak ext*.\allowbreak hits\_\allowbreak rows} at $k=21$,
-105, 106) and \src{F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json:\allowbreak truth}; ``main text'' = main-text
-Table~T4 co-occurring values. The early files additionally record precision
-0.1429/0.3143 (ext1) and 0.0/0.0472 (ext2) with enrichment factors 0.71/1.57
-and 0.0/0.20 (\src{M1\_\allowbreak 01\_\allowbreak *:\allowbreak top1\%,top5\%}); the audit's corrected-direction
-recomputation gives 16/69 (EF 3.80/3.28) and 15/63 (EF 3.05/2.54), matching
-the delivered values above. Label and scoring pipelines of the early pass and
-the delivered pass are separate; all manuscript mining numbers trace to the
-delivered record (\src{F2\_\allowbreak D\_\allowbreak topk.\allowbreak json}, \src{F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json},
-\src{F5\_\allowbreak M\_\allowbreak two\_\allowbreak step.\allowbreak json}, \src{F6\_\allowbreak *}), and the early files are retained
-only as the documented difference.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: mining\_fig1\_\allowbreak data/\allowbreak M1\_\allowbreak 01\_\allowbreak global\_\allowbreak enrichment.\allowbreak json, M1\_\allowbreak 14\_\allowbreak mining\_\allowbreak statistics.\allowbreak json (per\_set.*), F2\_\allowbreak D\_\allowbreak topk.\allowbreak json:sets.ext*.hits\_rows, F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json:truth.\par\medskip
 
 % ---------------------------------------------------------------------------
 \section*{C.~~Full Detail Tables (S5--S14)}
@@ -725,22 +653,7 @@ PROTACTIER (single) & delivered & --- & \multicolumn{5}{c}{$n{=}20$, mean 0.6936
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} External runs and gate values verbatim
-from \src{figures/\allowbreak data/\allowbreak F2\_\allowbreak G\_\allowbreak methods.\allowbreak json} (\src{sets.\allowbreak ext*.\allowbreak baselines.\allowbreak <key>.\allowbreak runs}
-and \src{.\allowbreak gate\_\allowbreak value}; \src{gate\_\allowbreak from} = ``5-seed mean'' for the eight deep
-families, ``fine-tuned, applied directly'' for DP/TCPI on both sets and HAttn
-on ext1, ``pretrained zero-shot'' for HAttn on ext2 --- the gate value is the
-better of the two operating modes, per main.tex Methods). Deep-family runs are
-five independently seeded zero-shot predictions; named tools contribute one
-complete pair model per set. Internal CV column from
-\src{F1\_\allowbreak D\_\allowbreak cv.\allowbreak json:\allowbreak methods} (ours $=$ 2 seeds $\times$ 5 folds, mean of the
-10 fold values, main-text co-occurrence 0.9492; baselines $=$ five-seed mean).
-Ours row: run means derived from \src{F2\_\allowbreak G\_\allowbreak methods.\allowbreak json:\allowbreak sets.\allowbreak ext*.\allowbreak ours\_\allowbreak runs}
-(the five delivered 4-member runs; \src{diag\_\allowbreak chemberta\_\allowbreak ens\_\allowbreak v3\_\allowbreak scores.\allowbreak npz}
-reproduces them), full20 from \src{:\allowbreak ours\_\allowbreak full20}; single-seed row from
-\src{:\allowbreak ours\_\allowbreak single\_\allowbreak mean}. Main-text co-occurrences: gate values $=$
-Table~T2 columns verbatim (0.6839 \allowbreak / 0.7334 MLP \dots); CV column $=$ Table~T1.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F2\_G\_methods.json:sets.ext*.baselines, figures/data/F1\_D\_cv.json:methods.\par\medskip
 
 \medskip
 \noindent\head{Table S6.} \textit{Ensemble-size sweep $k=1..20$ (expected
@@ -775,17 +688,7 @@ Ext.\,2 & $+0.0112$ & $+0.0076$ & $+0.0152$ & 1.00 \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Sweep verbatim from
-\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak D\_\allowbreak ensemble\_\allowbreak size.\allowbreak json} (\src{size.\allowbreak ext*.\allowbreak <k>.\allowbreak mean/\allowbreak min/\allowbreak max/\allowbreak n};
-$k\leq 5$ exhaustive over all $\binom{20}{k}$ subsets, $k=10/15$ 2000 random
-draws, $k=20$ the full ensemble --- file \src{def}). Gain statistics computed
-from \src{F3\_\allowbreak L\_\allowbreak ens\_\allowbreak gain.\allowbreak json:\allowbreak gain.\allowbreak ext*.\allowbreak gain} ($n=4845$ per set,
-\src{p\_\allowbreak positive} $=1.0$): median 0.009267/0.011224, min 0.004438/0.007577,
-max 0.014638/0.015176 ($^{\dagger}$derived; the medians and weakest values
-are main-text co-occurrences $+0.0093/+0.0112$ and $+0.0044/+0.0076$). The
-$k=1$ mean 0.6936/0.7319 and $k=20$ 0.7055/0.7468 are main-text Table~T3
-co-occurring values.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F3\_D\_ensemble\_size.json:size.ext*.<k>, figures/data/F3\_L\_ens\_gain.json:gain.ext*.\par\medskip
 
 \medskip
 \noindent\head{Table S7.} \textit{Ablation variants: 26 variants, three seeds
@@ -829,23 +732,7 @@ class reweight (rows x2) & 0.6927 & 0.6874 & 0.6733 & 0.5354 & 0.5500 & 0.5125 \
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Verbatim from
-\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak A\_\allowbreak variants.\allowbreak json} (\src{variants.\allowbreak ext*.\allowbreak <variant>.\allowbreak auc};
-the file also carries per-seed paired \src{delta} and \src{mean\_\allowbreak delta} against
-the wide baseline, paired by seed index). Baseline:
-\src{F3\_\allowbreak A\_\allowbreak variants.\allowbreak json:\allowbreak baseline} (wide encoder, no ChemBERTa,
-\src{diag\_\allowbreak wide\_\allowbreak ext\_\allowbreak v3}). File note (quoted): gated-era lr \allowbreak / flat-head
-variants are excluded --- no same-era single-model zero-shot baseline was
-stored. Variant naming follows the file; \src{td} = tower dropout,
-\src{wd} = weight decay, \src{lr} = learning rate, \src{dim} = width,
-\src{noaux} = auxiliary head disabled, \src{nosam} = SAM disabled,
-\src{pat6} = patience 6. The two rows with ChemBERTa-level deltas
-(``chemberta'') are the pretrained-molecular-semantics variant that becomes
-the delivered generation. Main-text co-occurrence: at lr
-$8{\times}10^{-4}$, td 0.5 gives 0.6764/0.6801 and the delivered +td0.7
-variant 0.6866/0.6986 (\src{F3\_\allowbreak B\_\allowbreak factor\_\allowbreak levels.\allowbreak json:\allowbreak levels.\allowbreak lr['8e-4']},
-\src{levels.\allowbreak td['0.\allowbreak 5']}; variant \src{wide+td0.\allowbreak 7}).
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F3\_A\_variants.json:variants.ext*.<variant>.auc.\par\medskip
 
 \medskip
 \noindent\head{Table S8.} \textit{Single-factor levels (wide generation,
@@ -872,15 +759,7 @@ width & 128 (generation default) & 0.6764 & 0.6801 \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Verbatim from
-\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak B\_\allowbreak factor\_\allowbreak levels.\allowbreak json:\allowbreak levels.\allowbreak lr/\allowbreak td/\allowbreak wd/\allowbreak width}; file
-\src{def}: zero-shot AUC (mean of 3 seeds) per factor level, wide generation;
-the wide-generation default configuration follows the selection-stage best
-configuration with tower dropout 0.5 (lr $8{\times}10^{-4}$, wd $10^{-4}$,
-width 128); missing levels were not run. Factor code \src{td} = tower
-dropout, \src{wd} = weight decay. Main-text co-occurrence: the default
-0.6764/0.6801 vs.\ delivered td 0.7 caliber 0.6866/0.6986.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F3\_B\_factor\_levels.json:levels.{lr,td,wd,width}.\par\medskip
 
 \medskip
 \noindent\head{Table S9.} \textit{Tower attention of the delivered ten-tower
@@ -903,17 +782,7 @@ Tower & Ext.\,1 attention & Ext.\,2 attention \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Verbatim from
-\src{figures/\allowbreak data/\allowbreak F4\_\allowbreak E\_\allowbreak tower\_\allowbreak attention.\allowbreak json:\allowbreak att.\allowbreak ext1} and \src{:\allowbreak att.\allowbreak ext2}
-over \src{:\allowbreak towers}; near-zero weights are listed as recorded. The hero tower
-\src{prot\_\allowbreak t5\_\allowbreak xl} carries attention 1.0 on both sets; the largest of the
-other nine towers is $3.41\times10^{-9}$ (ext1) and
-$2.92\times10^{-11}$ (ext2) --- main-text co-occurrence ``weight 1.0 to
-prot\_t5\_xl and at most $3.4\times10^{-9}$ to each of the other nine
-towers''. File note (quoted): values are the X13 npy raw with tower names
-re-mapped to \src{selection\_\allowbreak v3.\allowbreak json} order (audit B-13: the X13 JSON names
-were shifted by the hard-coded name table).
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F4\_E\_tower\_attention.json:att.ext1, :att.ext2.\par\medskip
 
 \medskip
 \noindent\head{Table S10.} \textit{Leakage audit: per-fold overlap shares
@@ -952,16 +821,7 @@ Duplicates & rows & 6749 & \multicolumn{3}{l}{unique molecules: 6516} \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Verbatim from
-\src{figures/\allowbreak data/\allowbreak F1\_\allowbreak C\_\allowbreak leakage.\allowbreak json} (\src{<scheme>.\allowbreak folds[*].\allowbreak n\_\allowbreak val/\allowbreak exact/\allowbreak scaffold/\allowbreak twin},
-\src{<scheme>.\allowbreak mean}, \src{duplicates.\allowbreak *}, \src{twin\_\allowbreak thr}); file \src{def}:
-share of validation rows whose molecule has, in the training folds, an
-identical structure \allowbreak / the same Murcko scaffold \allowbreak / a near-twin (Morgan r2
-2048-bit Tanimoto $\geq$ 0.6); random split uses KFold(5, shuffle, seed 0).
-Main-text co-occurrences: 233 of 6749 duplicate rows; 6516 unique molecules;
-14 conflicting-label molecules in 28 rows; random-split mean exact share
-5.1\% ($0.0514$) with scaffold-grouped folds at $0.0021$ ($0.2$\%).
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F1\_C\_leakage.json:<scheme>.folds/.mean, :duplicates.\par\medskip
 
 \medskip
 \noindent\head{Table S11.} \textit{Leave-one-target-out register: gated
@@ -988,18 +848,7 @@ CV wide+CB (delivered) & wide+cb & 0.9492 & 0.9508, 0.9475 \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Verbatim from
-\src{figures/\allowbreak data/\allowbreak F1\_\allowbreak E\_\allowbreak loto.\allowbreak json} (\src{rows[0].\allowbreak dots} = LOTO seeds,
-\src{rows[2.\allowbreak .\allowbreak 4]} = CV rows, \src{loto\_\allowbreak grid[*]} = the same values as
-\src{F3\_\allowbreak E\_\allowbreak selection\_\allowbreak grid.\allowbreak json:\allowbreak grid}); means derived. File \src{def}
-(quoted): ``both LOTO rows and CV gated are the previous-generation gated
-encoder at selection-stage configurations: the delivered configuration was
-never LOTO-tested; wide $=$ wide encoder without ChemBERTa (2 seeds, archived
-2026-12-24 log); wide+CB $=$ delivered configuration (2 seeds)''. Reference
-lines in the same file (\src{ref}): delivered zero-shot 5-run mean
-0.7027/0.7434 and full20 0.7055/0.7468. Main-text co-occurrences: gated
-five-seed CV mean 0.9406, LOTO 0.6534; grid best (td 0.5) LOTO mean 0.6621.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F1\_E\_loto.json:rows, :loto\_grid.\par\medskip
 
 \medskip
 \noindent\head{Table S12.} \textit{Five-rerun variability band and bootstrap
@@ -1022,19 +871,7 @@ Bootstrap (1000 resamples) & run mean & 95\% CI & ext1: [0.6629, 0.7409] & ext2:
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Rerun entries verbatim from
-\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak L\_\allowbreak uncertainty.\allowbreak json:\allowbreak reruns} (log names shortened to
-their suffix; \src{single\_\allowbreak model\_\allowbreak mean}, \src{full20}, \src{crashed},
-\src{delivered}); spreads and bootstrap from
-\src{:\allowbreak sets.\allowbreak ext*.\allowbreak rerun.\allowbreak spread\_\allowbreak single/\allowbreak spread\_\allowbreak full20} and
-\src{:\allowbreak sets.\allowbreak ext*.\allowbreak boot\_\allowbreak ci} (\src{n\_\allowbreak boot} $=1000$). The crashed first run
-produced no mean and is excluded, as the main text reports; the last listed
-log produced no seeds. Main-text co-occurrences: single-model spread 0.0084 /
-0.0152, full20 spread 0.0010 \allowbreak / 0.0151, intervals [0.663, 0.741] and
-[0.719, 0.767]; per-run bootstrap intervals in
-\src{:\allowbreak sets.\allowbreak ext*.\allowbreak boot\_\allowbreak each}; 20-seed single-model AUCs and quartiles in
-\src{:\allowbreak sets.\allowbreak ext*.\allowbreak seed\_\allowbreak auc}, \src{seed\_\allowbreak q}.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F2\_L\_uncertainty.json:reruns, :sets.ext*.rerun/.boot\_ci.\par\medskip
 
 \medskip
 \noindent\head{Table S13.} \textit{Seed-rank consistency: Spearman
@@ -1050,14 +887,7 @@ ext2 & 190 & 0.8754 & 0.8087 & 0.9349 & 0.8608 & 0.8964 \\
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Median and quartiles verbatim from
-\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak O\_\allowbreak seed\_\allowbreak rank\_\allowbreak corr.\allowbreak json:\allowbreak corr.\allowbreak ext*.\allowbreak median},
-\src{.\allowbreak q} (the file stores four quantiles at $p=0.05/0.25/0.75/0.95$; Q1/Q3
-shown); min/max derived from the stored 190-value arrays \src{corr.\allowbreak ext*.\allowbreak rho}.
-Main-text co-occurrences: medians 0.888 (ext1) and 0.875 (ext2). The full
-190-pair arrays are in the file; per-set extrema (ext1 0.7529--0.9434, ext2
-0.8087--0.9349) bound the panel spread.
-\par\bigskip
+\noindent\footnotesize\textit{Note.} Source: figures/data/F3\_O\_seed\_rank\_corr.json:corr.ext*.\par\medskip
 
 \medskip
 \noindent\head{Table S14.} \textit{External per-target register (7 targets:
@@ -1083,7 +913,181 @@ Decomposition & Set & overall & within share & within AUC & cross AUC & target-s
 \bottomrule
 \end{tabular}
 \par\nopagebreak\smallskip\nopagebreak
-\noindent\footnotesize\textit{Note.} Per-target rows verbatim from
+\noindent\footnotesize\textit{Note.} Source: figures/data/F2\_B\_circos\_target.json:ext*, figures/data/F2\_O\_auc\_decomp.json:ext*.\par\medskip
+
+% ---------------------------------------------------------------------------
+\section*{D.~~Derivation and Provenance Notes}
+\addcontentsline{toc}{section}{D. Derivation and Provenance Notes}
+\footnotesize
+The one-line notes in Sections B and C cite each table's primary source only. The blocks below record, table by table, what the one-line notes omit: the derivation formulas behind values marked \textit{derived}, the cross-checks against main-text co-occurring values, and the file conventions needed to re-read the source files. Numbering follows the tables (D1--D15) and the one panel note (D16).
+\par\medskip
+\noindent\head{D1 (Table S1), source: figures/\allowbreak data/\allowbreak F3\_\allowbreak C\_\allowbreak generations.\allowbreak json:\allowbreak generations.\allowbreak *, results/\allowbreak final\_\allowbreak main\_\allowbreak v3.\allowbreak json:\allowbreak cfg/\allowbreak seeds.} Row values from
+\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak C\_\allowbreak generations.\allowbreak json} (\src{generations.\allowbreak gated}, \src{.\allowbreak wide},
+\src{.\allowbreak wide+CB}); the per-seed CV/LOTO arrays are quoted verbatim; single-seed
+zero-shot columns report the count of seeds and the derived mean of the listed
+array (gated: 20 seeds per set, \src{generations.\allowbreak gated.\allowbreak zero\_\allowbreak single};
+wide: 3 seeds per set, tower-dropout 0.5 caliber; wide+CB: 20 delivered seeds
+per set, \src{F2\_\allowbreak G\_\allowbreak methods.\allowbreak json:\allowbreak sets.\allowbreak ext*.\allowbreak ours\_\allowbreak single\_\allowbreak mean}
+$= 0.6936/0.7319$, matching the $k=1$ row of Table~S6).
+``---'' = not run (the delivered generation was never LOTO-tested; gated had no
+ensemble stage). Delivered generation (wide+CB) values 0.7027/0.7434 (5-run
+mean) and 0.7055/0.7468 (full20) are the main-text co-occurring values.
+Tower register: external and interpretability layers run the ten towers of
+\src{selection\_\allowbreak v3.\allowbreak json:\allowbreak towers} $=$ \src{F4\_\allowbreak E\_\allowbreak tower\_\allowbreak attention.\allowbreak json:\allowbreak towers};
+the internal benchmark layer runs the eight-tower subset of
+\src{selection\_\allowbreak v4.\allowbreak json:\allowbreak towers} without the two newest-generation models
+(esmc\_600m, esm3\_sm); the tower lists are the single declared difference
+between the layers. Delivered configuration:
+\src{results/\allowbreak final\_\allowbreak main\_\allowbreak v3.\allowbreak json:\allowbreak cfg} --- lr $8{\times}10^{-4}$, wd
+$10^{-3}$, tower dropout 0.7, SAM $\rho=0.05$, 40 epochs, patience 8,
+d\_model 128, all richer interaction modules off, loss bce\_posw; CV seeds
+0.9507912/0.9475159 (\src{final\_\allowbreak main\_\allowbreak v3.\allowbreak json:\allowbreak seeds[*].\allowbreak cv\_\allowbreak auc\_\allowbreak mean}).\par\medskip
+\noindent\head{D2 (Table S2), source: figures/\allowbreak data/\allowbreak mols\_\allowbreak train.\allowbreak npz, mols\_\allowbreak ext1.\allowbreak npz, mols\_\allowbreak ext2.\allowbreak npz (can/\allowbreak target/\allowbreak y).} Rows are the entries of
+\src{figures/\allowbreak data/\allowbreak mols\_\allowbreak train.\allowbreak npz}, \src{mols\_\allowbreak ext1.\allowbreak npz}, \src{mols\_\allowbreak ext2.\allowbreak npz}
+(fields \src{can}, \src{target}, \src{y}) whose canonical SMILES string is
+longer than 256 characters --- the cap enforced by
+\src{code/\allowbreak data\_\allowbreak core.\allowbreak py} (\src{MAX\_\allowbreak CHAR\_\allowbreak LEN = 256}), i.e.\ the
+molecular-string window the manuscript reports as the 256-token truncation.
+Recomputed counts 17/60/27 match main.tex Methods verbatim. ``Row'' is the
+0-based row index in the npz; ``Len.'' the SMILES character count (criterion
+value); target names appended from \src{data/\allowbreak chembl\_\allowbreak target\_\allowbreak map.\allowbreak json} and
+\src{F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbreak json}. The training set stores pair rows: a molecule
+appears once per target pair it participates in.\par\medskip
+\noindent\head{D3 (Table S3), source: figures/\allowbreak data/\allowbreak F2\_\allowbreak I\_\allowbreak trivial.\allowbreak json:\allowbreak sets.\allowbreak ext1/\allowbreak ext2.\allowbreak <rule>.\allowbreak auc.} Rule values verbatim from
+\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak I\_\allowbreak trivial.\allowbreak json} (\src{sets.\allowbreak ext1.\allowbreak <rule>.\allowbreak auc},
+\src{.\allowbreak sign}; ext2 the same). Sign convention (file \src{def}): the direction
+with AUC $\geq 0.5$ is kept; $+$ = larger value scored functional, $-$ =
+smaller value scored functional. ``Best single-property rule'' and the
+``target-share oracle'' rows repeat the file extrema (derived argmax).
+PROTACTIER row: \src{results/\allowbreak diag\_\allowbreak chemberta\_\allowbreak ens\_\allowbreak v3.\allowbreak json:\allowbreak set\_\allowbreak ext1.\allowbreak full20}
+$=0.7054937$, \src{:\allowbreak set\_\allowbreak ext2.\allowbreak full20} $=0.7467750$, quoted at the main text's
+4-decimal precision; the score-level recomputation in
+\src{F2\_\allowbreak O\_\allowbreak auc\_\allowbreak decomp.\allowbreak json} (\src{ext*.\allowbreak auc\_\allowbreak overall} $=0.7054923/0.7467731$)
+rounds to the same values. Data/finding, stated without framing: on
+External~Set~2 the HAC rule with negative direction reaches 0.8697, the QED
+rule 0.8154, and the target-share oracle 0.8732, all above the delivered
+model's 0.7468; on External~Set~1 the target-share oracle reaches 0.7317
+against 0.7055. The main-text Supplementary Material statement describes this
+rule as the ``hierarchical-clustering negative rule''; the data file defines
+it as the heavy-atom-count single-property rule with negative direction
+(\src{F2\_\allowbreak I\_\allowbreak trivial.\allowbreak json:\allowbreak sets.\allowbreak ext2.\allowbreak HAC}). The wording mismatch is flagged to
+the main text; the numbers are as above.\par\medskip
+\noindent\head{D4 (Table S4a/b), source: figures/\allowbreak data/\allowbreak F2\_\allowbreak D\_\allowbreak topk.\allowbreak json:\allowbreak sets.\allowbreak ext1/\allowbreak ext2.\allowbreak {k,hits\_\allowbreak rows,hits\_\allowbreak distinct,n\_\allowbreak distinct}.} Grids verbatim from
+\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak D\_\allowbreak topk.\allowbreak json} (\src{sets.\allowbreak ext1.\allowbreak k}, \src{hits\_\allowbreak rows},
+\src{hits\_\allowbreak distinct}, \src{n\_\allowbreak distinct}; ext2 the same). File definition: the
+top-$k$ rows of the 20-member mean-rank score; a molecule counts once and is
+functional if any of its rows is. $^{\dagger}$Derived: precision $=$
+hits/k; enrichment factor $=$ precision $/$ base rate (base rates
+\src{sets.\allowbreak ext*.\allowbreak base\_\allowbreak rate} $=$ 0.2005 \allowbreak / 0.2343). The rows $k=21$ (16/15
+hits), $k=105$ (69), $k=106$ (63) are the main-text Table~T4 co-occurring
+values (0.7619, 0.6571, 0.7143, 0.5943).\par\medskip
+\noindent\head{D5 (Table S4c), source: figures/\allowbreak data/\allowbreak F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbreak json:\allowbreak ext*, figures/\allowbreak data/\allowbreak F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json:\allowbreak rows.} $n$, $n_{\mathrm{func}}$, share, and the
+within-target AUC with molecule-level bootstrap bounds from
+\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbreak json} (\src{ext*.\allowbreak name/\allowbreak n/\allowbreak n\_\allowbreak func/\allowbreak func\_\allowbreak share/\allowbreak auc\_\allowbreak in/\allowbreak auc\_\allowbreak in\_\allowbreak lo/\allowbreak auc\_\allowbreak in\_\allowbreak hi});
+AUC is undefined on single-class targets and the file stores \src{null}
+(TLR4/TLR8/TLR9 all functional; PD-L1/PD-1 all binding-only). Top-5\% columns
+from \src{F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json} (\src{rows.\allowbreak name/\allowbreak set/\allowbreak n/\allowbreak nF/\allowbreak nB/\allowbreak scaf}): molecules
+of the target inside the set's top-5\% by ensemble rank; $n_F$ functional,
+$n_B$ binding-only, \src{scaf} = distinct Murcko scaffolds among them.\par\medskip
+\noindent\head{D6 (Table S5), source: figures/\allowbreak data/\allowbreak F2\_\allowbreak G\_\allowbreak methods.\allowbreak json:\allowbreak sets.\allowbreak ext*.\allowbreak baselines, figures/\allowbreak data/\allowbreak F1\_\allowbreak D\_\allowbreak cv.\allowbreak json:\allowbreak methods.} External runs and gate values verbatim
+from \src{figures/\allowbreak data/\allowbreak F2\_\allowbreak G\_\allowbreak methods.\allowbreak json} (\src{sets.\allowbreak ext*.\allowbreak baselines.\allowbreak <key>.\allowbreak runs}
+and \src{.\allowbreak gate\_\allowbreak value}; \src{gate\_\allowbreak from} = ``5-seed mean'' for the eight deep
+families, ``fine-tuned, applied directly'' for DP/TCPI on both sets and HAttn
+on ext1, ``pretrained zero-shot'' for HAttn on ext2 --- the gate value is the
+better of the two operating modes, per main.tex Methods). Deep-family runs are
+five independently seeded zero-shot predictions; named tools contribute one
+complete pair model per set. Internal CV column from
+\src{F1\_\allowbreak D\_\allowbreak cv.\allowbreak json:\allowbreak methods} (ours $=$ 2 seeds $\times$ 5 folds, mean of the
+10 fold values, main-text co-occurrence 0.9492; baselines $=$ five-seed mean).
+Ours row: run means derived from \src{F2\_\allowbreak G\_\allowbreak methods.\allowbreak json:\allowbreak sets.\allowbreak ext*.\allowbreak ours\_\allowbreak runs}
+(the five delivered 4-member runs; \src{diag\_\allowbreak chemberta\_\allowbreak ens\_\allowbreak v3\_\allowbreak scores.\allowbreak npz}
+reproduces them), full20 from \src{:\allowbreak ours\_\allowbreak full20}; single-seed row from
+\src{:\allowbreak ours\_\allowbreak single\_\allowbreak mean}. Main-text co-occurrences: gate values $=$
+Table~T2 columns verbatim (0.6839 \allowbreak / 0.7334 MLP \dots); CV column $=$ Table~T1.\par\medskip
+\noindent\head{D7 (Table S6), source: figures/\allowbreak data/\allowbreak F3\_\allowbreak D\_\allowbreak ensemble\_\allowbreak size.\allowbreak json:\allowbreak size.\allowbreak ext*.\allowbreak <k>, figures/\allowbreak data/\allowbreak F3\_\allowbreak L\_\allowbreak ens\_\allowbreak gain.\allowbreak json:\allowbreak gain.\allowbreak ext*.} Sweep verbatim from
+\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak D\_\allowbreak ensemble\_\allowbreak size.\allowbreak json} (\src{size.\allowbreak ext*.\allowbreak <k>.\allowbreak mean/\allowbreak min/\allowbreak max/\allowbreak n};
+$k\leq 5$ exhaustive over all $\binom{20}{k}$ subsets, $k=10/15$ 2000 random
+draws, $k=20$ the full ensemble --- file \src{def}). Gain statistics computed
+from \src{F3\_\allowbreak L\_\allowbreak ens\_\allowbreak gain.\allowbreak json:\allowbreak gain.\allowbreak ext*.\allowbreak gain} ($n=4845$ per set,
+\src{p\_\allowbreak positive} $=1.0$): median 0.009267/0.011224, min 0.004438/0.007577,
+max 0.014638/0.015176 ($^{\dagger}$derived; the medians and weakest values
+are main-text co-occurrences $+0.0093/+0.0112$ and $+0.0044/+0.0076$). The
+$k=1$ mean 0.6936/0.7319 and $k=20$ 0.7055/0.7468 are main-text Table~T3
+co-occurring values.\par\medskip
+\noindent\head{D8 (Table S7), source: figures/\allowbreak data/\allowbreak F3\_\allowbreak A\_\allowbreak variants.\allowbreak json:\allowbreak variants.\allowbreak ext*.\allowbreak <variant>.\allowbreak auc.} Verbatim from
+\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak A\_\allowbreak variants.\allowbreak json} (\src{variants.\allowbreak ext*.\allowbreak <variant>.\allowbreak auc};
+the file also carries per-seed paired \src{delta} and \src{mean\_\allowbreak delta} against
+the wide baseline, paired by seed index). Baseline:
+\src{F3\_\allowbreak A\_\allowbreak variants.\allowbreak json:\allowbreak baseline} (wide encoder, no ChemBERTa,
+\src{diag\_\allowbreak wide\_\allowbreak ext\_\allowbreak v3}). File note (quoted): gated-era lr \allowbreak / flat-head
+variants are excluded --- no same-era single-model zero-shot baseline was
+stored. Variant naming follows the file; \src{td} = tower dropout,
+\src{wd} = weight decay, \src{lr} = learning rate, \src{dim} = width,
+\src{noaux} = auxiliary head disabled, \src{nosam} = SAM disabled,
+\src{pat6} = patience 6. The two rows with ChemBERTa-level deltas
+(``chemberta'') are the pretrained-molecular-semantics variant that becomes
+the delivered generation. Main-text co-occurrence: at lr
+$8{\times}10^{-4}$, td 0.5 gives 0.6764/0.6801 and the delivered +td0.7
+variant 0.6866/0.6986 (\src{F3\_\allowbreak B\_\allowbreak factor\_\allowbreak levels.\allowbreak json:\allowbreak levels.\allowbreak lr['8e-4']},
+\src{levels.\allowbreak td['0.\allowbreak 5']}; variant \src{wide+td0.\allowbreak 7}).\par\medskip
+\noindent\head{D9 (Table S8), source: figures/\allowbreak data/\allowbreak F3\_\allowbreak B\_\allowbreak factor\_\allowbreak levels.\allowbreak json:\allowbreak levels.\allowbreak {lr,td,wd,width}.} Verbatim from
+\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak B\_\allowbreak factor\_\allowbreak levels.\allowbreak json:\allowbreak levels.\allowbreak lr/\allowbreak td/\allowbreak wd/\allowbreak width}; file
+\src{def}: zero-shot AUC (mean of 3 seeds) per factor level, wide generation;
+the wide-generation default configuration follows the selection-stage best
+configuration with tower dropout 0.5 (lr $8{\times}10^{-4}$, wd $10^{-4}$,
+width 128); missing levels were not run. Factor code \src{td} = tower
+dropout, \src{wd} = weight decay. Main-text co-occurrence: the default
+0.6764/0.6801 vs.\ delivered td 0.7 caliber 0.6866/0.6986.\par\medskip
+\noindent\head{D10 (Table S9), source: figures/\allowbreak data/\allowbreak F4\_\allowbreak E\_\allowbreak tower\_\allowbreak attention.\allowbreak json:\allowbreak att.\allowbreak ext1, :\allowbreak att.\allowbreak ext2.} Verbatim from
+\src{figures/\allowbreak data/\allowbreak F4\_\allowbreak E\_\allowbreak tower\_\allowbreak attention.\allowbreak json:\allowbreak att.\allowbreak ext1} and \src{:\allowbreak att.\allowbreak ext2}
+over \src{:\allowbreak towers}; near-zero weights are listed as recorded. The hero tower
+\src{prot\_\allowbreak t5\_\allowbreak xl} carries attention 1.0 on both sets; the largest of the
+other nine towers is $3.41\times10^{-9}$ (ext1) and
+$2.92\times10^{-11}$ (ext2) --- main-text co-occurrence ``weight 1.0 to
+prot\_t5\_xl and at most $3.4\times10^{-9}$ to each of the other nine
+towers''. File note (quoted): values are the X13 npy raw with tower names
+re-mapped to \src{selection\_\allowbreak v3.\allowbreak json} order (audit B-13: the X13 JSON names
+were shifted by the hard-coded name table).\par\medskip
+\noindent\head{D11 (Table S10), source: figures/\allowbreak data/\allowbreak F1\_\allowbreak C\_\allowbreak leakage.\allowbreak json:\allowbreak <scheme>.\allowbreak folds/\allowbreak .\allowbreak mean, :\allowbreak duplicates.} Verbatim from
+\src{figures/\allowbreak data/\allowbreak F1\_\allowbreak C\_\allowbreak leakage.\allowbreak json} (\src{<scheme>.\allowbreak folds[*].\allowbreak n\_\allowbreak val/\allowbreak exact/\allowbreak scaffold/\allowbreak twin},
+\src{<scheme>.\allowbreak mean}, \src{duplicates.\allowbreak *}, \src{twin\_\allowbreak thr}); file \src{def}:
+share of validation rows whose molecule has, in the training folds, an
+identical structure \allowbreak / the same Murcko scaffold \allowbreak / a near-twin (Morgan r2
+2048-bit Tanimoto $\geq$ 0.6); random split uses KFold(5, shuffle, seed 0).
+Main-text co-occurrences: 233 of 6749 duplicate rows; 6516 unique molecules;
+14 conflicting-label molecules in 28 rows; random-split mean exact share
+5.1\% ($0.0514$) with scaffold-grouped folds at $0.0021$ ($0.2$\%).\par\medskip
+\noindent\head{D12 (Table S11), source: figures/\allowbreak data/\allowbreak F1\_\allowbreak E\_\allowbreak loto.\allowbreak json:\allowbreak rows, :\allowbreak loto\_\allowbreak grid.} Verbatim from
+\src{figures/\allowbreak data/\allowbreak F1\_\allowbreak E\_\allowbreak loto.\allowbreak json} (\src{rows[0].\allowbreak dots} = LOTO seeds,
+\src{rows[2.\allowbreak .\allowbreak 4]} = CV rows, \src{loto\_\allowbreak grid[*]} = the same values as
+\src{F3\_\allowbreak E\_\allowbreak selection\_\allowbreak grid.\allowbreak json:\allowbreak grid}); means derived. File \src{def}
+(quoted): ``both LOTO rows and CV gated are the previous-generation gated
+encoder at selection-stage configurations: the delivered configuration was
+never LOTO-tested; wide $=$ wide encoder without ChemBERTa (2 seeds, archived
+2026-12-24 log); wide+CB $=$ delivered configuration (2 seeds)''. Reference
+lines in the same file (\src{ref}): delivered zero-shot 5-run mean
+0.7027/0.7434 and full20 0.7055/0.7468. Main-text co-occurrences: gated
+five-seed CV mean 0.9406, LOTO 0.6534; grid best (td 0.5) LOTO mean 0.6621.\par\medskip
+\noindent\head{D13 (Table S12), source: figures/\allowbreak data/\allowbreak F2\_\allowbreak L\_\allowbreak uncertainty.\allowbreak json:\allowbreak reruns, :\allowbreak sets.\allowbreak ext*.\allowbreak rerun/\allowbreak .\allowbreak boot\_\allowbreak ci.} Rerun entries verbatim from
+\src{figures/\allowbreak data/\allowbreak F2\_\allowbreak L\_\allowbreak uncertainty.\allowbreak json:\allowbreak reruns} (log names shortened to
+their suffix; \src{single\_\allowbreak model\_\allowbreak mean}, \src{full20}, \src{crashed},
+\src{delivered}); spreads and bootstrap from
+\src{:\allowbreak sets.\allowbreak ext*.\allowbreak rerun.\allowbreak spread\_\allowbreak single/\allowbreak spread\_\allowbreak full20} and
+\src{:\allowbreak sets.\allowbreak ext*.\allowbreak boot\_\allowbreak ci} (\src{n\_\allowbreak boot} $=1000$). The crashed first run
+produced no mean and is excluded, as the main text reports; the last listed
+log produced no seeds. Main-text co-occurrences: single-model spread 0.0084 /
+0.0152, full20 spread 0.0010 \allowbreak / 0.0151, intervals [0.663, 0.741] and
+[0.719, 0.767]; per-run bootstrap intervals in
+\src{:\allowbreak sets.\allowbreak ext*.\allowbreak boot\_\allowbreak each}; 20-seed single-model AUCs and quartiles in
+\src{:\allowbreak sets.\allowbreak ext*.\allowbreak seed\_\allowbreak auc}, \src{seed\_\allowbreak q}.\par\medskip
+\noindent\head{D14 (Table S13), source: figures/\allowbreak data/\allowbreak F3\_\allowbreak O\_\allowbreak seed\_\allowbreak rank\_\allowbreak corr.\allowbreak json:\allowbreak corr.\allowbreak ext*.} Median and quartiles verbatim from
+\src{figures/\allowbreak data/\allowbreak F3\_\allowbreak O\_\allowbreak seed\_\allowbreak rank\_\allowbreak corr.\allowbreak json:\allowbreak corr.\allowbreak ext*.\allowbreak median},
+\src{.\allowbreak q} (the file stores four quantiles at $p=0.05/0.25/0.75/0.95$; Q1/Q3
+shown); min/max derived from the stored 190-value arrays \src{corr.\allowbreak ext*.\allowbreak rho}.
+Main-text co-occurrences: medians 0.888 (ext1) and 0.875 (ext2). The full
+190-pair arrays are in the file; per-set extrema (ext1 0.7529--0.9434, ext2
+0.8087--0.9349) bound the panel spread.\par\medskip
+\noindent\head{D15 (Table S14), source: figures/\allowbreak data/\allowbreak F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbreak json:\allowbreak ext*, figures/\allowbreak data/\allowbreak F2\_\allowbreak O\_\allowbreak auc\_\allowbreak decomp.\allowbreak json:\allowbreak ext*.} Per-target rows verbatim from
 \src{figures/\allowbreak data/\allowbreak F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbreak json} (\src{ext*.\allowbreak name/\allowbreak n/\allowbreak n\_\allowbreak func/\allowbreak func\_\allowbreak share/\allowbreak med\_\allowbreak percentile}
 with \src{\_\allowbreak lo/\allowbreak \_\allowbreak hi} bootstrap bounds, \src{auc\_\allowbreak in} with bounds; \src{null}
 on single-class targets). Set totals derived from the same rows: ext1
@@ -1096,14 +1100,24 @@ $+ (1-w_{\mathrm{in}})\cdot$AUC(cross-target pairs); the target-share-only
 rule scores each molecule by its target's functional share (ties 0.5) and is
 undefeated within targets (0.5) while perfect across targets (1.0) --- the
 mechanism behind the S3 oracle values. Within-target AUC by target (file
-\src{within\_\allowbreak auc\_\allowbreak by\_\allowbreak target}): TLR7 0.7277, TNF 0.7865.
-\par\bigskip
-
-% ---------------------------------------------------------------------------
-\section*{Data-File Map}
-\addcontentsline{toc}{section}{Data-File Map}
+\src{within\_\allowbreak auc\_\allowbreak by\_\allowbreak target}): TLR7 0.7277, TNF 0.7865.\par\medskip
+\noindent\head{D16 (Panel N2-1), source: mining\_\allowbreak fig1\_\allowbreak data/\allowbreak M1\_\allowbreak 01\_\allowbreak global\_\allowbreak enrichment.\allowbreak json, M1\_\allowbreak 14\_\allowbreak mining\_\allowbreak statistics.\allowbreak json (per\_\allowbreak set.\allowbreak *), F2\_\allowbreak D\_\allowbreak topk.\allowbreak json:\allowbreak sets.\allowbreak ext*.\allowbreak hits\_\allowbreak rows, F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json:\allowbreak truth.} \src{mining\_\allowbreak fig1\_\allowbreak data/\allowbreak M1\_\allowbreak 01\_\allowbreak global\_\allowbreak enrichment.\allowbreak json}
+and \src{M1\_\allowbreak 14\_\allowbreak mining\_\allowbreak statistics.\allowbreak json} (\src{per\_\allowbreak set.\allowbreak *.\allowbreak top1\%.\allowbreak hits},
+\src{top5\%.\allowbreak hits}; both files carry the same values). Delivered panel
+values from \src{F2\_\allowbreak D\_\allowbreak topk.\allowbreak json} (\src{sets.\allowbreak ext*.\allowbreak hits\_\allowbreak rows} at $k=21$,
+105, 106) and \src{F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json:\allowbreak truth}; ``main text'' = main-text
+Table~T4 co-occurring values. The early files additionally record precision
+0.1429/0.3143 (ext1) and 0.0/0.0472 (ext2) with enrichment factors 0.71/1.57
+and 0.0/0.20 (\src{M1\_\allowbreak 01\_\allowbreak *:\allowbreak top1\%,top5\%}); the audit's corrected-direction
+recomputation gives 16/69 (EF 3.80/3.28) and 15/63 (EF 3.05/2.54), matching
+the delivered values above. Label and scoring pipelines of the early pass and
+the delivered pass are separate; all manuscript mining numbers trace to the
+delivered record (\src{F2\_\allowbreak D\_\allowbreak topk.\allowbreak json}, \src{F5\_\allowbreak C\_\allowbreak top5\_\allowbreak ring.\allowbreak json},
+\src{F5\_\allowbreak M\_\allowbreak two\_\allowbreak step.\allowbreak json}, \src{F6\_\allowbreak *}), and the early files are retained
+only as the documented difference.\par\medskip
+\par\medskip\medskip\noindent\head{Data-file map.} \addcontentsline{toc}{section}{Data-File Map}
 \footnotesize
-Tables and their sources, one line each:
+Tables and their sources, one line each (as in the one-line notes above):
 S1 $=$ \src{figures/\allowbreak data/\allowbreak F3\_\allowbreak C\_\allowbreak generations.\allowbreak json} + \src{F4\_\allowbreak E\_\allowbreak tower\_\allowbreak attention.\allowbreak json}
 + \src{results/\allowbreak final\_\allowbreak main\_\allowbreak v3.\allowbreak json} + \src{results/\allowbreak selection\_\allowbreak v3.\allowbreak json}/\src{selection\_\allowbreak v4.\allowbreak json};
 S2 $=$ \src{figures/\allowbreak data/\allowbreak mols\_\allowbreak train.\allowbreak npz}/\src{mols\_\allowbreak ext1.\allowbreak npz}/\src{mols\_\allowbreak ext2.\allowbreak npz}
@@ -1121,6 +1135,5 @@ S14 $=$ \src{F2\_\allowbreak B\_\allowbreak circos\_\allowbreak target.\allowbre
 Notes S1/S2 $=$ \src{F5\_\allowbreak M\_\allowbreak two\_\allowbreak step.\allowbreak json}, \src{F6\_\allowbreak A/\allowbreak C/\allowbreak G/\allowbreak H/\allowbreak J/\allowbreak L/\allowbreak N\_\allowbreak *.\allowbreak json},
 \src{mining\_\allowbreak fig1\_\allowbreak data/\allowbreak M1\_\allowbreak 01/\allowbreak M1\_\allowbreak 14}, \src{audit/\allowbreak FIGURE\_\allowbreak DATA\_\allowbreak AUDIT.\allowbreak md}.
 \par
-
 \vfill
 \end{document}
