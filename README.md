@@ -1,6 +1,6 @@
 # PROTACTIER — IEEE JBHI submission artifacts
 
-**PROTACTIER: Fusing Protein- and Molecule-Language-Model Towers for Target
+**PROTACTIER: Fusing Protein and Molecular Language Model Towers for Target
 Classification and Zero-Shot Functional Target Mining**
 
 PROTACTIER (PROTein ACTivity TIERing) is a wide multi-tower encoder that pairs
@@ -80,7 +80,7 @@ towers referenced by the model (ESM-2, ProtBERT, ProtT5-XL, ProtGPT2, ESM-C,
 ESM-3, ChemBERTa-zinc-base-v1) remain under their original upstream licenses
 and are not redistributed here.
 
-**Citation: cite the manuscript** — *PROTACTIER: Fusing Protein- and
-Molecule-Language-Model Towers for Target Classification and Zero-Shot
+**Citation: cite the manuscript** — *PROTACTIER: Fusing Protein and
+Molecular Language Model Towers for Target Classification and Zero-Shot
 Functional Target Mining* (IEEE Journal of Biomedical and Health Informatics,
 under review).
